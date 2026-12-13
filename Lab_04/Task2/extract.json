@@ -1,0 +1,5266 @@
+[
+  {
+    "_index": "packets-2026-11-24",
+    "_type": "doc",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.encap_type": "161",
+          "frame.time": "Nov 24, 2026 10:03:43.724530000 CET",
+          "frame.time_utc": "Nov 24, 2026 09:03:43.724530000 UTC",
+          "frame.time_epoch": "1795511023.724530000",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.030318000",
+          "frame.time_delta_displayed": "0.000000000",
+          "frame.time_relative": "2.670780000",
+          "frame.number": "10",
+          "frame.len": "26",
+          "frame.cap_len": "26",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "bluetooth:btle_rf:btle:btl2cap:btatt"
+        },
+        "bluetooth": {
+          "bluetooth.addr": "d9:c8:5e:32:03:3e",
+          "bluetooth.src": "d9:c8:5e:32:03:3e",
+          "bluetooth.addr": "54:6c:0e:64:4b:11",
+          "bluetooth.dst": "54:6c:0e:64:4b:11"
+        },
+        "btle_rf": {
+          "btle_rf.channel": "20",
+          "btle_rf.signal_dbm": "-56",
+          "btle_rf.signed_byte_unused": "-128",
+          "btle_rf.unsigned_byte_unused": "0",
+          "btle_rf.word_unused": "0x00000000",
+          "btle_rf.flags": "0x0d03",
+          "btle_rf.flags_tree": {
+            "btle_rf.flags.dewhitened": "1",
+            "btle_rf.flags.signal_dbm_valid": "1",
+            "btle_rf.flags.noise_dbm_valid": "0",
+            "btle_rf.flags.decrypted": "0",
+            "btle_rf.flags.reference_access_address_valid": "0",
+            "btle_rf.flags.access_address_offenses_valid": "0",
+            "btle_rf.flags.channel_aliased": "0",
+            "btle_rf.pdu_type": "2",
+            "btle_rf.flags.crc_checked": "1",
+            "btle_rf.flags.crc_valid": "1",
+            "btle_rf.flags.mic_checked": "0",
+            "btle_rf.flags.mic_valid": "0",
+            "btle_rf.phy": "0"
+          }
+        },
+        "btle": {
+          "btle.access_address": "0x17121535",
+          "btle.master_bd_addr": "d9:c8:5e:32:03:3e",
+          "btle.slave_bd_addr": "54:6c:0e:64:4b:11",
+          "btle.data_header": {
+            "btle.data_header.llid": "0x02",
+            "btle.data_header.next_expected_sequence_number": "0",
+            "btle.data_header.next_expected_sequence_number_tree": {
+              "_ws.expert": {
+                "btle.nack": "",
+                "_ws.expert.message": "Not acknowledged",
+                "_ws.expert.severity": "4194304",
+                "_ws.expert.group": "33554432"
+              }
+            },
+            "btle.data_header.sequence_number": "1",
+            "btle.data_header.more_data": "0",
+            "btle.data_header.cte_info_present": "0",
+            "btle.data_header.rfu": "0",
+            "btle.data_header.length": "7"
+          },
+          "btle.length": "7",
+          "btle.l2cap_index": "2",
+          "btle.connection_parameters_in": "7",
+          "btle.crc": "0xbef9bd"
+        },
+        "btl2cap": {
+          "btl2cap.length": "3",
+          "btl2cap.cid": "0x0004"
+        },
+        "btatt": {
+          "btatt.opcode": "0x0a",
+          "btatt.opcode_tree": {
+            "btatt.opcode.authentication_signature": "0",
+            "btatt.opcode.command": "0",
+            "btatt.opcode.method": "0x0a"
+          },
+          "btatt.handle": "0x003c"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-11-24",
+    "_type": "doc",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.encap_type": "161",
+          "frame.time": "Nov 24, 2026 10:03:43.724830000 CET",
+          "frame.time_utc": "Nov 24, 2026 09:03:43.724830000 UTC",
+          "frame.time_epoch": "1795511023.724830000",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.000300000",
+          "frame.time_delta_displayed": "0.000300000",
+          "frame.time_relative": "2.671080000",
+          "frame.number": "11",
+          "frame.len": "26",
+          "frame.cap_len": "26",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "bluetooth:btle_rf:btle:btl2cap:btatt"
+        },
+        "bluetooth": {
+          "bluetooth.addr": "54:6c:0e:64:4b:11",
+          "bluetooth.src": "54:6c:0e:64:4b:11",
+          "bluetooth.addr": "d9:c8:5e:32:03:3e",
+          "bluetooth.dst": "d9:c8:5e:32:03:3e"
+        },
+        "btle_rf": {
+          "btle_rf.channel": "20",
+          "btle_rf.signal_dbm": "-51",
+          "btle_rf.signed_byte_unused": "-128",
+          "btle_rf.unsigned_byte_unused": "0",
+          "btle_rf.word_unused": "0x00000000",
+          "btle_rf.flags": "0x0d83",
+          "btle_rf.flags_tree": {
+            "btle_rf.flags.dewhitened": "1",
+            "btle_rf.flags.signal_dbm_valid": "1",
+            "btle_rf.flags.noise_dbm_valid": "0",
+            "btle_rf.flags.decrypted": "0",
+            "btle_rf.flags.reference_access_address_valid": "0",
+            "btle_rf.flags.access_address_offenses_valid": "0",
+            "btle_rf.flags.channel_aliased": "0",
+            "btle_rf.pdu_type": "3",
+            "btle_rf.flags.crc_checked": "1",
+            "btle_rf.flags.crc_valid": "1",
+            "btle_rf.flags.mic_checked": "0",
+            "btle_rf.flags.mic_valid": "0",
+            "btle_rf.phy": "0"
+          }
+        },
+        "btle": {
+          "btle.access_address": "0x17121535",
+          "btle.master_bd_addr": "d9:c8:5e:32:03:3e",
+          "btle.slave_bd_addr": "54:6c:0e:64:4b:11",
+          "btle.data_header": {
+            "btle.data_header.llid": "0x02",
+            "btle.data_header.next_expected_sequence_number": "1",
+            "btle.data_header.next_expected_sequence_number_tree": {
+              "_ws.expert": {
+                "btle.nack": "",
+                "_ws.expert.message": "Not acknowledged",
+                "_ws.expert.severity": "4194304",
+                "_ws.expert.group": "33554432"
+              }
+            },
+            "btle.data_header.sequence_number": "1",
+            "btle.data_header.more_data": "0",
+            "btle.data_header.cte_info_present": "0",
+            "btle.data_header.rfu": "0",
+            "btle.data_header.length": "7"
+          },
+          "btle.length": "7",
+          "btle.l2cap_index": "3",
+          "btle.connection_parameters_in": "7",
+          "btle.crc": "0x18aebf"
+        },
+        "btl2cap": {
+          "btl2cap.length": "3",
+          "btl2cap.cid": "0x0004"
+        },
+        "btatt": {
+          "btatt.opcode": "0x0b",
+          "btatt.opcode_tree": {
+            "btatt.opcode.authentication_signature": "0",
+            "btatt.opcode.command": "0",
+            "btatt.opcode.method": "0x0b"
+          },
+          "btatt.handle": "0x003c",
+          "btatt.value": "1e:00",
+          "btatt.request_in_frame": "10"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-11-24",
+    "_type": "doc",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.encap_type": "161",
+          "frame.time": "Nov 24, 2026 10:03:43.757055000 CET",
+          "frame.time_utc": "Nov 24, 2026 09:03:43.757055000 UTC",
+          "frame.time_epoch": "1795511023.757055000",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.032225000",
+          "frame.time_delta_displayed": "0.032225000",
+          "frame.time_relative": "2.703305000",
+          "frame.number": "12",
+          "frame.len": "28",
+          "frame.cap_len": "28",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "bluetooth:btle_rf:btle:btl2cap:btatt"
+        },
+        "bluetooth": {
+          "bluetooth.addr": "d9:c8:5e:32:03:3e",
+          "bluetooth.src": "d9:c8:5e:32:03:3e",
+          "bluetooth.addr": "54:6c:0e:64:4b:11",
+          "bluetooth.dst": "54:6c:0e:64:4b:11"
+        },
+        "btle_rf": {
+          "btle_rf.channel": "29",
+          "btle_rf.signal_dbm": "-47",
+          "btle_rf.signed_byte_unused": "-128",
+          "btle_rf.unsigned_byte_unused": "0",
+          "btle_rf.word_unused": "0x00000000",
+          "btle_rf.flags": "0x0d03",
+          "btle_rf.flags_tree": {
+            "btle_rf.flags.dewhitened": "1",
+            "btle_rf.flags.signal_dbm_valid": "1",
+            "btle_rf.flags.noise_dbm_valid": "0",
+            "btle_rf.flags.decrypted": "0",
+            "btle_rf.flags.reference_access_address_valid": "0",
+            "btle_rf.flags.access_address_offenses_valid": "0",
+            "btle_rf.flags.channel_aliased": "0",
+            "btle_rf.pdu_type": "2",
+            "btle_rf.flags.crc_checked": "1",
+            "btle_rf.flags.crc_valid": "1",
+            "btle_rf.flags.mic_checked": "0",
+            "btle_rf.flags.mic_valid": "0",
+            "btle_rf.phy": "0"
+          }
+        },
+        "btle": {
+          "btle.access_address": "0x17121535",
+          "btle.master_bd_addr": "d9:c8:5e:32:03:3e",
+          "btle.slave_bd_addr": "54:6c:0e:64:4b:11",
+          "btle.data_header": {
+            "btle.data_header.llid": "0x02",
+            "btle.data_header.next_expected_sequence_number": "1",
+            "btle.data_header.next_expected_sequence_number_tree": {
+              "_ws.expert": {
+                "btle.nack": "",
+                "_ws.expert.message": "Not acknowledged",
+                "_ws.expert.severity": "4194304",
+                "_ws.expert.group": "33554432"
+              }
+            },
+            "btle.data_header.sequence_number": "0",
+            "btle.data_header.more_data": "0",
+            "btle.data_header.cte_info_present": "0",
+            "btle.data_header.rfu": "0",
+            "btle.data_header.length": "9"
+          },
+          "btle.length": "9",
+          "btle.l2cap_index": "4",
+          "btle.connection_parameters_in": "7",
+          "btle.crc": "0xc10957"
+        },
+        "btl2cap": {
+          "btl2cap.length": "5",
+          "btl2cap.cid": "0x0004"
+        },
+        "btatt": {
+          "btatt.opcode": "0x12",
+          "btatt.opcode_tree": {
+            "btatt.opcode.authentication_signature": "0",
+            "btatt.opcode.command": "0",
+            "btatt.opcode.method": "0x12"
+          },
+          "btatt.handle": "0x0035",
+          "btatt.value": "01:00"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-11-24",
+    "_type": "doc",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.encap_type": "161",
+          "frame.time": "Nov 24, 2026 10:03:43.787655000 CET",
+          "frame.time_utc": "Nov 24, 2026 09:03:43.787655000 UTC",
+          "frame.time_epoch": "1795511023.787655000",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.030150000",
+          "frame.time_delta_displayed": "0.030600000",
+          "frame.time_relative": "2.733905000",
+          "frame.number": "15",
+          "frame.len": "24",
+          "frame.cap_len": "24",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "bluetooth:btle_rf:btle:btl2cap:btatt"
+        },
+        "bluetooth": {
+          "bluetooth.addr": "54:6c:0e:64:4b:11",
+          "bluetooth.src": "54:6c:0e:64:4b:11",
+          "bluetooth.addr": "d9:c8:5e:32:03:3e",
+          "bluetooth.dst": "d9:c8:5e:32:03:3e"
+        },
+        "btle_rf": {
+          "btle_rf.channel": "38",
+          "btle_rf.signal_dbm": "-65",
+          "btle_rf.signed_byte_unused": "-128",
+          "btle_rf.unsigned_byte_unused": "0",
+          "btle_rf.word_unused": "0x00000000",
+          "btle_rf.flags": "0x0d83",
+          "btle_rf.flags_tree": {
+            "btle_rf.flags.dewhitened": "1",
+            "btle_rf.flags.signal_dbm_valid": "1",
+            "btle_rf.flags.noise_dbm_valid": "0",
+            "btle_rf.flags.decrypted": "0",
+            "btle_rf.flags.reference_access_address_valid": "0",
+            "btle_rf.flags.access_address_offenses_valid": "0",
+            "btle_rf.flags.channel_aliased": "0",
+            "btle_rf.pdu_type": "3",
+            "btle_rf.flags.crc_checked": "1",
+            "btle_rf.flags.crc_valid": "1",
+            "btle_rf.flags.mic_checked": "0",
+            "btle_rf.flags.mic_valid": "0",
+            "btle_rf.phy": "0"
+          }
+        },
+        "btle": {
+          "btle.access_address": "0x17121535",
+          "btle.master_bd_addr": "d9:c8:5e:32:03:3e",
+          "btle.slave_bd_addr": "54:6c:0e:64:4b:11",
+          "btle.data_header": {
+            "btle.data_header.llid": "0x02",
+            "btle.data_header.next_expected_sequence_number": "1",
+            "btle.data_header.next_expected_sequence_number_tree": {
+              "_ws.expert": {
+                "btle.nack": "",
+                "_ws.expert.message": "Not acknowledged",
+                "_ws.expert.severity": "4194304",
+                "_ws.expert.group": "33554432"
+              }
+            },
+            "btle.data_header.sequence_number": "1",
+            "btle.data_header.more_data": "0",
+            "btle.data_header.cte_info_present": "0",
+            "btle.data_header.rfu": "0",
+            "btle.data_header.length": "5"
+          },
+          "btle.length": "5",
+          "btle.l2cap_index": "5",
+          "btle.connection_parameters_in": "7",
+          "btle.crc": "0xc3ac6f"
+        },
+        "btl2cap": {
+          "btl2cap.length": "1",
+          "btl2cap.cid": "0x0004"
+        },
+        "btatt": {
+          "btatt.opcode": "0x13",
+          "btatt.opcode_tree": {
+            "btatt.opcode.authentication_signature": "0",
+            "btatt.opcode.command": "0",
+            "btatt.opcode.method": "0x13"
+          },
+          "btatt.handle": "0x0035",
+          "btatt.request_in_frame": "12"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-11-24",
+    "_type": "doc",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.encap_type": "161",
+          "frame.time": "Nov 24, 2026 10:03:43.818255000 CET",
+          "frame.time_utc": "Nov 24, 2026 09:03:43.818255000 UTC",
+          "frame.time_epoch": "1795511023.818255000",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.030150000",
+          "frame.time_delta_displayed": "0.030600000",
+          "frame.time_relative": "2.764505000",
+          "frame.number": "18",
+          "frame.len": "30",
+          "frame.cap_len": "30",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "bluetooth:btle_rf:btle:btl2cap:btatt"
+        },
+        "bluetooth": {
+          "bluetooth.addr": "54:6c:0e:64:4b:11",
+          "bluetooth.src": "54:6c:0e:64:4b:11",
+          "bluetooth.addr": "d9:c8:5e:32:03:3e",
+          "bluetooth.dst": "d9:c8:5e:32:03:3e"
+        },
+        "btle_rf": {
+          "btle_rf.channel": "9",
+          "btle_rf.signal_dbm": "-60",
+          "btle_rf.signed_byte_unused": "-128",
+          "btle_rf.unsigned_byte_unused": "0",
+          "btle_rf.word_unused": "0x00000000",
+          "btle_rf.flags": "0x0d83",
+          "btle_rf.flags_tree": {
+            "btle_rf.flags.dewhitened": "1",
+            "btle_rf.flags.signal_dbm_valid": "1",
+            "btle_rf.flags.noise_dbm_valid": "0",
+            "btle_rf.flags.decrypted": "0",
+            "btle_rf.flags.reference_access_address_valid": "0",
+            "btle_rf.flags.access_address_offenses_valid": "0",
+            "btle_rf.flags.channel_aliased": "0",
+            "btle_rf.pdu_type": "3",
+            "btle_rf.flags.crc_checked": "1",
+            "btle_rf.flags.crc_valid": "1",
+            "btle_rf.flags.mic_checked": "0",
+            "btle_rf.flags.mic_valid": "0",
+            "btle_rf.phy": "0"
+          }
+        },
+        "btle": {
+          "btle.access_address": "0x17121535",
+          "btle.master_bd_addr": "d9:c8:5e:32:03:3e",
+          "btle.slave_bd_addr": "54:6c:0e:64:4b:11",
+          "btle.data_header": {
+            "btle.data_header.llid": "0x02",
+            "btle.data_header.next_expected_sequence_number": "0",
+            "btle.data_header.next_expected_sequence_number_tree": {
+              "_ws.expert": {
+                "btle.nack": "",
+                "_ws.expert.message": "Not acknowledged",
+                "_ws.expert.severity": "4194304",
+                "_ws.expert.group": "33554432"
+              }
+            },
+            "btle.data_header.sequence_number": "1",
+            "btle.data_header.more_data": "0",
+            "btle.data_header.cte_info_present": "0",
+            "btle.data_header.rfu": "0",
+            "btle.data_header.length": "11"
+          },
+          "btle.length": "11",
+          "btle.l2cap_index": "6",
+          "btle.connection_parameters_in": "7",
+          "btle.crc": "0x3bf199"
+        },
+        "btl2cap": {
+          "btl2cap.length": "7",
+          "btl2cap.cid": "0x0004"
+        },
+        "btatt": {
+          "btatt.opcode": "0x1b",
+          "btatt.opcode_tree": {
+            "btatt.opcode.authentication_signature": "0",
+            "btatt.opcode.command": "0",
+            "btatt.opcode.method": "0x1b"
+          },
+          "btatt.handle": "0x0034",
+          "btatt.value": "52:8c:0a:48"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-11-24",
+    "_type": "doc",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.encap_type": "161",
+          "frame.time": "Nov 24, 2026 10:03:43.830260000 CET",
+          "frame.time_utc": "Nov 24, 2026 09:03:43.830260000 UTC",
+          "frame.time_epoch": "1795511023.830260000",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.012005000",
+          "frame.time_delta_displayed": "0.012005000",
+          "frame.time_relative": "2.776510000",
+          "frame.number": "19",
+          "frame.len": "37",
+          "frame.cap_len": "37",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "bluetooth:btle_rf:btle:btl2cap:btatt"
+        },
+        "bluetooth": {
+          "bluetooth.addr": "d9:c8:5e:32:03:3e",
+          "bluetooth.src": "d9:c8:5e:32:03:3e",
+          "bluetooth.addr": "54:6c:0e:64:4b:11",
+          "bluetooth.dst": "54:6c:0e:64:4b:11"
+        },
+        "btle_rf": {
+          "btle_rf.channel": "19",
+          "btle_rf.signal_dbm": "-53",
+          "btle_rf.signed_byte_unused": "-128",
+          "btle_rf.unsigned_byte_unused": "0",
+          "btle_rf.word_unused": "0x00000000",
+          "btle_rf.flags": "0x0d03",
+          "btle_rf.flags_tree": {
+            "btle_rf.flags.dewhitened": "1",
+            "btle_rf.flags.signal_dbm_valid": "1",
+            "btle_rf.flags.noise_dbm_valid": "0",
+            "btle_rf.flags.decrypted": "0",
+            "btle_rf.flags.reference_access_address_valid": "0",
+            "btle_rf.flags.access_address_offenses_valid": "0",
+            "btle_rf.flags.channel_aliased": "0",
+            "btle_rf.pdu_type": "2",
+            "btle_rf.flags.crc_checked": "1",
+            "btle_rf.flags.crc_valid": "1",
+            "btle_rf.flags.mic_checked": "0",
+            "btle_rf.flags.mic_valid": "0",
+            "btle_rf.phy": "0"
+          }
+        },
+        "btle": {
+          "btle.access_address": "0x17121535",
+          "btle.master_bd_addr": "d9:c8:5e:32:03:3e",
+          "btle.slave_bd_addr": "54:6c:0e:64:4b:11",
+          "btle.data_header": {
+            "btle.data_header.llid": "0x02",
+            "btle.data_header.next_expected_sequence_number": "1",
+            "btle.data_header.next_expected_sequence_number_tree": {
+              "_ws.expert": {
+                "btle.nack": "",
+                "_ws.expert.message": "Not acknowledged",
+                "_ws.expert.severity": "4194304",
+                "_ws.expert.group": "33554432"
+              }
+            },
+            "btle.data_header.sequence_number": "1",
+            "btle.data_header.more_data": "0",
+            "btle.data_header.cte_info_present": "0",
+            "btle.data_header.rfu": "0",
+            "btle.data_header.length": "18"
+          },
+          "btle.length": "18",
+          "btle.l2cap_index": "7",
+          "btle.connection_parameters_in": "7",
+          "btle.crc": "0x55db58"
+        },
+        "btl2cap": {
+          "btl2cap.length": "14",
+          "btl2cap.cid": "0x0004"
+        },
+        "btatt": {
+          "btatt.opcode": "0x12",
+          "btatt.opcode_tree": {
+            "btatt.opcode.authentication_signature": "0",
+            "btatt.opcode.command": "0",
+            "btatt.opcode.method": "0x12"
+          },
+          "btatt.handle": "0x0037",
+          "btatt.value": "4d:d4:ca:d7:75:f1:29:54:5a:99:67"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-11-24",
+    "_type": "doc",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.encap_type": "161",
+          "frame.time": "Nov 24, 2026 10:03:43.830560000 CET",
+          "frame.time_utc": "Nov 24, 2026 09:03:43.830560000 UTC",
+          "frame.time_epoch": "1795511023.830560000",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.000300000",
+          "frame.time_delta_displayed": "0.000300000",
+          "frame.time_relative": "2.776810000",
+          "frame.number": "20",
+          "frame.len": "24",
+          "frame.cap_len": "24",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "bluetooth:btle_rf:btle:btl2cap:btatt"
+        },
+        "bluetooth": {
+          "bluetooth.addr": "54:6c:0e:64:4b:11",
+          "bluetooth.src": "54:6c:0e:64:4b:11",
+          "bluetooth.addr": "d9:c8:5e:32:03:3e",
+          "bluetooth.dst": "d9:c8:5e:32:03:3e"
+        },
+        "btle_rf": {
+          "btle_rf.channel": "19",
+          "btle_rf.signal_dbm": "-64",
+          "btle_rf.signed_byte_unused": "-128",
+          "btle_rf.unsigned_byte_unused": "0",
+          "btle_rf.word_unused": "0x00000000",
+          "btle_rf.flags": "0x0d83",
+          "btle_rf.flags_tree": {
+            "btle_rf.flags.dewhitened": "1",
+            "btle_rf.flags.signal_dbm_valid": "1",
+            "btle_rf.flags.noise_dbm_valid": "0",
+            "btle_rf.flags.decrypted": "0",
+            "btle_rf.flags.reference_access_address_valid": "0",
+            "btle_rf.flags.access_address_offenses_valid": "0",
+            "btle_rf.flags.channel_aliased": "0",
+            "btle_rf.pdu_type": "3",
+            "btle_rf.flags.crc_checked": "1",
+            "btle_rf.flags.crc_valid": "1",
+            "btle_rf.flags.mic_checked": "0",
+            "btle_rf.flags.mic_valid": "0",
+            "btle_rf.phy": "0"
+          }
+        },
+        "btle": {
+          "btle.access_address": "0x17121535",
+          "btle.master_bd_addr": "d9:c8:5e:32:03:3e",
+          "btle.slave_bd_addr": "54:6c:0e:64:4b:11",
+          "btle.data_header": {
+            "btle.data_header.llid": "0x02",
+            "btle.data_header.next_expected_sequence_number": "1",
+            "btle.data_header.next_expected_sequence_number_tree": {
+              "_ws.expert": {
+                "btle.nack": "",
+                "_ws.expert.message": "Not acknowledged",
+                "_ws.expert.severity": "4194304",
+                "_ws.expert.group": "33554432"
+              }
+            },
+            "btle.data_header.sequence_number": "0",
+            "btle.data_header.more_data": "0",
+            "btle.data_header.cte_info_present": "0",
+            "btle.data_header.rfu": "0",
+            "btle.data_header.length": "5"
+          },
+          "btle.length": "5",
+          "btle.l2cap_index": "8",
+          "btle.connection_parameters_in": "7",
+          "btle.crc": "0xc68198"
+        },
+        "btl2cap": {
+          "btl2cap.length": "1",
+          "btl2cap.cid": "0x0004"
+        },
+        "btatt": {
+          "btatt.opcode": "0x13",
+          "btatt.opcode_tree": {
+            "btatt.opcode.authentication_signature": "0",
+            "btatt.opcode.command": "0",
+            "btatt.opcode.method": "0x13"
+          },
+          "btatt.handle": "0x0037",
+          "btatt.request_in_frame": "19"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-11-24",
+    "_type": "doc",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.encap_type": "161",
+          "frame.time": "Nov 24, 2026 10:03:43.830860000 CET",
+          "frame.time_utc": "Nov 24, 2026 09:03:43.830860000 UTC",
+          "frame.time_epoch": "1795511023.830860000",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.000300000",
+          "frame.time_delta_displayed": "0.000300000",
+          "frame.time_relative": "2.777110000",
+          "frame.number": "21",
+          "frame.len": "37",
+          "frame.cap_len": "37",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "bluetooth:btle_rf:btle:btl2cap:btatt"
+        },
+        "bluetooth": {
+          "bluetooth.addr": "54:6c:0e:64:4b:11",
+          "bluetooth.src": "54:6c:0e:64:4b:11",
+          "bluetooth.addr": "d9:c8:5e:32:03:3e",
+          "bluetooth.dst": "d9:c8:5e:32:03:3e"
+        },
+        "btle_rf": {
+          "btle_rf.channel": "19",
+          "btle_rf.signal_dbm": "-63",
+          "btle_rf.signed_byte_unused": "-128",
+          "btle_rf.unsigned_byte_unused": "0",
+          "btle_rf.word_unused": "0x00000000",
+          "btle_rf.flags": "0x0d83",
+          "btle_rf.flags_tree": {
+            "btle_rf.flags.dewhitened": "1",
+            "btle_rf.flags.signal_dbm_valid": "1",
+            "btle_rf.flags.noise_dbm_valid": "0",
+            "btle_rf.flags.decrypted": "0",
+            "btle_rf.flags.reference_access_address_valid": "0",
+            "btle_rf.flags.access_address_offenses_valid": "0",
+            "btle_rf.flags.channel_aliased": "0",
+            "btle_rf.pdu_type": "3",
+            "btle_rf.flags.crc_checked": "1",
+            "btle_rf.flags.crc_valid": "1",
+            "btle_rf.flags.mic_checked": "0",
+            "btle_rf.flags.mic_valid": "0",
+            "btle_rf.phy": "0"
+          }
+        },
+        "btle": {
+          "btle.access_address": "0x17121535",
+          "btle.master_bd_addr": "d9:c8:5e:32:03:3e",
+          "btle.slave_bd_addr": "54:6c:0e:64:4b:11",
+          "btle.data_header": {
+            "btle.data_header.llid": "0x02",
+            "btle.data_header.next_expected_sequence_number": "1",
+            "btle.data_header.next_expected_sequence_number_tree": {
+              "_ws.expert": {
+                "btle.nack": "",
+                "_ws.expert.message": "Not acknowledged",
+                "_ws.expert.severity": "4194304",
+                "_ws.expert.group": "33554432"
+              }
+            },
+            "btle.data_header.sequence_number": "1",
+            "btle.data_header.more_data": "0",
+            "btle.data_header.cte_info_present": "0",
+            "btle.data_header.rfu": "0",
+            "btle.data_header.length": "18"
+          },
+          "btle.length": "18",
+          "btle.l2cap_index": "9",
+          "btle.connection_parameters_in": "7",
+          "btle.crc": "0x90fd86"
+        },
+        "btl2cap": {
+          "btl2cap.length": "14",
+          "btl2cap.cid": "0x0004"
+        },
+        "btatt": {
+          "btatt.opcode": "0x1b",
+          "btatt.opcode_tree": {
+            "btatt.opcode.authentication_signature": "0",
+            "btatt.opcode.command": "0",
+            "btatt.opcode.method": "0x1b"
+          },
+          "btatt.handle": "0x0039",
+          "btatt.value": "4c:d4:ca:d7:75:f1:29:e0:51:ee:c1"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-11-24",
+    "_type": "doc",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.encap_type": "161",
+          "frame.time": "Nov 24, 2026 10:05:16.463250000 CET",
+          "frame.time_utc": "Nov 24, 2026 09:05:16.463250000 UTC",
+          "frame.time_epoch": "1795511116.463250000",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.021842000",
+          "frame.time_delta_displayed": "92.632390000",
+          "frame.time_relative": "95.409500000",
+          "frame.number": "31",
+          "frame.len": "26",
+          "frame.cap_len": "26",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "bluetooth:btle_rf:btle:btl2cap:btatt"
+        },
+        "bluetooth": {
+          "bluetooth.addr": "d9:c8:5e:32:03:3e",
+          "bluetooth.src": "d9:c8:5e:32:03:3e",
+          "bluetooth.addr": "54:6c:0e:64:4b:11",
+          "bluetooth.dst": "54:6c:0e:64:4b:11"
+        },
+        "btle_rf": {
+          "btle_rf.channel": "38",
+          "btle_rf.signal_dbm": "-51",
+          "btle_rf.signed_byte_unused": "-128",
+          "btle_rf.unsigned_byte_unused": "0",
+          "btle_rf.word_unused": "0x00000000",
+          "btle_rf.flags": "0x0d03",
+          "btle_rf.flags_tree": {
+            "btle_rf.flags.dewhitened": "1",
+            "btle_rf.flags.signal_dbm_valid": "1",
+            "btle_rf.flags.noise_dbm_valid": "0",
+            "btle_rf.flags.decrypted": "0",
+            "btle_rf.flags.reference_access_address_valid": "0",
+            "btle_rf.flags.access_address_offenses_valid": "0",
+            "btle_rf.flags.channel_aliased": "0",
+            "btle_rf.pdu_type": "2",
+            "btle_rf.flags.crc_checked": "1",
+            "btle_rf.flags.crc_valid": "1",
+            "btle_rf.flags.mic_checked": "0",
+            "btle_rf.flags.mic_valid": "0",
+            "btle_rf.phy": "0"
+          }
+        },
+        "btle": {
+          "btle.access_address": "0xb68211ee",
+          "btle.master_bd_addr": "d9:c8:5e:32:03:3e",
+          "btle.slave_bd_addr": "54:6c:0e:64:4b:11",
+          "btle.data_header": {
+            "btle.data_header.llid": "0x02",
+            "btle.data_header.next_expected_sequence_number": "1",
+            "btle.data_header.next_expected_sequence_number_tree": {
+              "_ws.expert": {
+                "btle.nack": "",
+                "_ws.expert.message": "Not acknowledged",
+                "_ws.expert.severity": "4194304",
+                "_ws.expert.group": "33554432"
+              }
+            },
+            "btle.data_header.sequence_number": "0",
+            "btle.data_header.more_data": "0",
+            "btle.data_header.cte_info_present": "0",
+            "btle.data_header.rfu": "0",
+            "btle.data_header.length": "7"
+          },
+          "btle.length": "7",
+          "btle.l2cap_index": "12",
+          "btle.connection_parameters_in": "26",
+          "btle.crc": "0x555dc8"
+        },
+        "btl2cap": {
+          "btl2cap.length": "3",
+          "btl2cap.cid": "0x0004"
+        },
+        "btatt": {
+          "btatt.opcode": "0x0a",
+          "btatt.opcode_tree": {
+            "btatt.opcode.authentication_signature": "0",
+            "btatt.opcode.command": "0",
+            "btatt.opcode.method": "0x0a"
+          },
+          "btatt.handle": "0x003c"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-11-24",
+    "_type": "doc",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.encap_type": "161",
+          "frame.time": "Nov 24, 2026 10:05:16.493850000 CET",
+          "frame.time_utc": "Nov 24, 2026 09:05:16.493850000 UTC",
+          "frame.time_epoch": "1795511116.493850000",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.030150000",
+          "frame.time_delta_displayed": "0.030600000",
+          "frame.time_relative": "95.440100000",
+          "frame.number": "34",
+          "frame.len": "26",
+          "frame.cap_len": "26",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "bluetooth:btle_rf:btle:btl2cap:btatt"
+        },
+        "bluetooth": {
+          "bluetooth.addr": "54:6c:0e:64:4b:11",
+          "bluetooth.src": "54:6c:0e:64:4b:11",
+          "bluetooth.addr": "d9:c8:5e:32:03:3e",
+          "bluetooth.dst": "d9:c8:5e:32:03:3e"
+        },
+        "btle_rf": {
+          "btle_rf.channel": "13",
+          "btle_rf.signal_dbm": "-48",
+          "btle_rf.signed_byte_unused": "-128",
+          "btle_rf.unsigned_byte_unused": "0",
+          "btle_rf.word_unused": "0x00000000",
+          "btle_rf.flags": "0x0d83",
+          "btle_rf.flags_tree": {
+            "btle_rf.flags.dewhitened": "1",
+            "btle_rf.flags.signal_dbm_valid": "1",
+            "btle_rf.flags.noise_dbm_valid": "0",
+            "btle_rf.flags.decrypted": "0",
+            "btle_rf.flags.reference_access_address_valid": "0",
+            "btle_rf.flags.access_address_offenses_valid": "0",
+            "btle_rf.flags.channel_aliased": "0",
+            "btle_rf.pdu_type": "3",
+            "btle_rf.flags.crc_checked": "1",
+            "btle_rf.flags.crc_valid": "1",
+            "btle_rf.flags.mic_checked": "0",
+            "btle_rf.flags.mic_valid": "0",
+            "btle_rf.phy": "0"
+          }
+        },
+        "btle": {
+          "btle.access_address": "0xb68211ee",
+          "btle.master_bd_addr": "d9:c8:5e:32:03:3e",
+          "btle.slave_bd_addr": "54:6c:0e:64:4b:11",
+          "btle.data_header": {
+            "btle.data_header.llid": "0x02",
+            "btle.data_header.next_expected_sequence_number": "1",
+            "btle.data_header.next_expected_sequence_number_tree": {
+              "_ws.expert": {
+                "btle.nack": "",
+                "_ws.expert.message": "Not acknowledged",
+                "_ws.expert.severity": "4194304",
+                "_ws.expert.group": "33554432"
+              }
+            },
+            "btle.data_header.sequence_number": "1",
+            "btle.data_header.more_data": "0",
+            "btle.data_header.cte_info_present": "0",
+            "btle.data_header.rfu": "0",
+            "btle.data_header.length": "7"
+          },
+          "btle.length": "7",
+          "btle.l2cap_index": "13",
+          "btle.connection_parameters_in": "26",
+          "btle.crc": "0x558de3"
+        },
+        "btl2cap": {
+          "btl2cap.length": "3",
+          "btl2cap.cid": "0x0004"
+        },
+        "btatt": {
+          "btatt.opcode": "0x0b",
+          "btatt.opcode_tree": {
+            "btatt.opcode.authentication_signature": "0",
+            "btatt.opcode.command": "0",
+            "btatt.opcode.method": "0x0b"
+          },
+          "btatt.handle": "0x003c",
+          "btatt.value": "1f:00",
+          "btatt.request_in_frame": "31"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-11-24",
+    "_type": "doc",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.encap_type": "161",
+          "frame.time": "Nov 24, 2026 10:05:16.531885000 CET",
+          "frame.time_utc": "Nov 24, 2026 09:05:16.531885000 UTC",
+          "frame.time_epoch": "1795511116.531885000",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.038035000",
+          "frame.time_delta_displayed": "0.038035000",
+          "frame.time_relative": "95.478135000",
+          "frame.number": "35",
+          "frame.len": "28",
+          "frame.cap_len": "28",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "bluetooth:btle_rf:btle:btl2cap:btatt"
+        },
+        "bluetooth": {
+          "bluetooth.addr": "d9:c8:5e:32:03:3e",
+          "bluetooth.src": "d9:c8:5e:32:03:3e",
+          "bluetooth.addr": "54:6c:0e:64:4b:11",
+          "bluetooth.dst": "54:6c:0e:64:4b:11"
+        },
+        "btle_rf": {
+          "btle_rf.channel": "25",
+          "btle_rf.signal_dbm": "-62",
+          "btle_rf.signed_byte_unused": "-128",
+          "btle_rf.unsigned_byte_unused": "0",
+          "btle_rf.word_unused": "0x00000000",
+          "btle_rf.flags": "0x0d03",
+          "btle_rf.flags_tree": {
+            "btle_rf.flags.dewhitened": "1",
+            "btle_rf.flags.signal_dbm_valid": "1",
+            "btle_rf.flags.noise_dbm_valid": "0",
+            "btle_rf.flags.decrypted": "0",
+            "btle_rf.flags.reference_access_address_valid": "0",
+            "btle_rf.flags.access_address_offenses_valid": "0",
+            "btle_rf.flags.channel_aliased": "0",
+            "btle_rf.pdu_type": "2",
+            "btle_rf.flags.crc_checked": "1",
+            "btle_rf.flags.crc_valid": "1",
+            "btle_rf.flags.mic_checked": "0",
+            "btle_rf.flags.mic_valid": "0",
+            "btle_rf.phy": "0"
+          }
+        },
+        "btle": {
+          "btle.access_address": "0xb68211ee",
+          "btle.master_bd_addr": "d9:c8:5e:32:03:3e",
+          "btle.slave_bd_addr": "54:6c:0e:64:4b:11",
+          "btle.data_header": {
+            "btle.data_header.llid": "0x02",
+            "btle.data_header.next_expected_sequence_number": "1",
+            "btle.data_header.next_expected_sequence_number_tree": {
+              "_ws.expert": {
+                "btle.nack": "",
+                "_ws.expert.message": "Not acknowledged",
+                "_ws.expert.severity": "4194304",
+                "_ws.expert.group": "33554432"
+              }
+            },
+            "btle.data_header.sequence_number": "0",
+            "btle.data_header.more_data": "0",
+            "btle.data_header.cte_info_present": "0",
+            "btle.data_header.rfu": "0",
+            "btle.data_header.length": "9"
+          },
+          "btle.length": "9",
+          "btle.l2cap_index": "14",
+          "btle.connection_parameters_in": "26",
+          "btle.crc": "0xf996ca"
+        },
+        "btl2cap": {
+          "btl2cap.length": "5",
+          "btl2cap.cid": "0x0004"
+        },
+        "btatt": {
+          "btatt.opcode": "0x12",
+          "btatt.opcode_tree": {
+            "btatt.opcode.authentication_signature": "0",
+            "btatt.opcode.command": "0",
+            "btatt.opcode.method": "0x12"
+          },
+          "btatt.handle": "0x0035",
+          "btatt.value": "01:00"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-11-24",
+    "_type": "doc",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.encap_type": "161",
+          "frame.time": "Nov 24, 2026 10:05:16.562485000 CET",
+          "frame.time_utc": "Nov 24, 2026 09:05:16.562485000 UTC",
+          "frame.time_epoch": "1795511116.562485000",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.030150000",
+          "frame.time_delta_displayed": "0.030600000",
+          "frame.time_relative": "95.508735000",
+          "frame.number": "38",
+          "frame.len": "24",
+          "frame.cap_len": "24",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "bluetooth:btle_rf:btle:btl2cap:btatt"
+        },
+        "bluetooth": {
+          "bluetooth.addr": "54:6c:0e:64:4b:11",
+          "bluetooth.src": "54:6c:0e:64:4b:11",
+          "bluetooth.addr": "d9:c8:5e:32:03:3e",
+          "bluetooth.dst": "d9:c8:5e:32:03:3e"
+        },
+        "btle_rf": {
+          "btle_rf.channel": "37",
+          "btle_rf.signal_dbm": "-48",
+          "btle_rf.signed_byte_unused": "-128",
+          "btle_rf.unsigned_byte_unused": "0",
+          "btle_rf.word_unused": "0x00000000",
+          "btle_rf.flags": "0x0d83",
+          "btle_rf.flags_tree": {
+            "btle_rf.flags.dewhitened": "1",
+            "btle_rf.flags.signal_dbm_valid": "1",
+            "btle_rf.flags.noise_dbm_valid": "0",
+            "btle_rf.flags.decrypted": "0",
+            "btle_rf.flags.reference_access_address_valid": "0",
+            "btle_rf.flags.access_address_offenses_valid": "0",
+            "btle_rf.flags.channel_aliased": "0",
+            "btle_rf.pdu_type": "3",
+            "btle_rf.flags.crc_checked": "1",
+            "btle_rf.flags.crc_valid": "1",
+            "btle_rf.flags.mic_checked": "0",
+            "btle_rf.flags.mic_valid": "0",
+            "btle_rf.phy": "0"
+          }
+        },
+        "btle": {
+          "btle.access_address": "0xb68211ee",
+          "btle.master_bd_addr": "d9:c8:5e:32:03:3e",
+          "btle.slave_bd_addr": "54:6c:0e:64:4b:11",
+          "btle.data_header": {
+            "btle.data_header.llid": "0x02",
+            "btle.data_header.next_expected_sequence_number": "1",
+            "btle.data_header.next_expected_sequence_number_tree": {
+              "_ws.expert": {
+                "btle.nack": "",
+                "_ws.expert.message": "Not acknowledged",
+                "_ws.expert.severity": "4194304",
+                "_ws.expert.group": "33554432"
+              }
+            },
+            "btle.data_header.sequence_number": "1",
+            "btle.data_header.more_data": "0",
+            "btle.data_header.cte_info_present": "0",
+            "btle.data_header.rfu": "0",
+            "btle.data_header.length": "5"
+          },
+          "btle.length": "5",
+          "btle.l2cap_index": "15",
+          "btle.connection_parameters_in": "26",
+          "btle.crc": "0x23cea3"
+        },
+        "btl2cap": {
+          "btl2cap.length": "1",
+          "btl2cap.cid": "0x0004"
+        },
+        "btatt": {
+          "btatt.opcode": "0x13",
+          "btatt.opcode_tree": {
+            "btatt.opcode.authentication_signature": "0",
+            "btatt.opcode.command": "0",
+            "btatt.opcode.method": "0x13"
+          },
+          "btatt.handle": "0x0035",
+          "btatt.request_in_frame": "35"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-11-24",
+    "_type": "doc",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.encap_type": "161",
+          "frame.time": "Nov 24, 2026 10:05:16.562785000 CET",
+          "frame.time_utc": "Nov 24, 2026 09:05:16.562785000 UTC",
+          "frame.time_epoch": "1795511116.562785000",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.000300000",
+          "frame.time_delta_displayed": "0.000300000",
+          "frame.time_relative": "95.509035000",
+          "frame.number": "39",
+          "frame.len": "30",
+          "frame.cap_len": "30",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "bluetooth:btle_rf:btle:btl2cap:btatt"
+        },
+        "bluetooth": {
+          "bluetooth.addr": "54:6c:0e:64:4b:11",
+          "bluetooth.src": "54:6c:0e:64:4b:11",
+          "bluetooth.addr": "d9:c8:5e:32:03:3e",
+          "bluetooth.dst": "d9:c8:5e:32:03:3e"
+        },
+        "btle_rf": {
+          "btle_rf.channel": "37",
+          "btle_rf.signal_dbm": "-55",
+          "btle_rf.signed_byte_unused": "-128",
+          "btle_rf.unsigned_byte_unused": "0",
+          "btle_rf.word_unused": "0x00000000",
+          "btle_rf.flags": "0x0d83",
+          "btle_rf.flags_tree": {
+            "btle_rf.flags.dewhitened": "1",
+            "btle_rf.flags.signal_dbm_valid": "1",
+            "btle_rf.flags.noise_dbm_valid": "0",
+            "btle_rf.flags.decrypted": "0",
+            "btle_rf.flags.reference_access_address_valid": "0",
+            "btle_rf.flags.access_address_offenses_valid": "0",
+            "btle_rf.flags.channel_aliased": "0",
+            "btle_rf.pdu_type": "3",
+            "btle_rf.flags.crc_checked": "1",
+            "btle_rf.flags.crc_valid": "1",
+            "btle_rf.flags.mic_checked": "0",
+            "btle_rf.flags.mic_valid": "0",
+            "btle_rf.phy": "0"
+          }
+        },
+        "btle": {
+          "btle.access_address": "0xb68211ee",
+          "btle.master_bd_addr": "d9:c8:5e:32:03:3e",
+          "btle.slave_bd_addr": "54:6c:0e:64:4b:11",
+          "btle.data_header": {
+            "btle.data_header.llid": "0x02",
+            "btle.data_header.next_expected_sequence_number": "1",
+            "btle.data_header.next_expected_sequence_number_tree": {
+              "_ws.expert": {
+                "btle.nack": "",
+                "_ws.expert.message": "Not acknowledged",
+                "_ws.expert.severity": "4194304",
+                "_ws.expert.group": "33554432"
+              }
+            },
+            "btle.data_header.sequence_number": "0",
+            "btle.data_header.more_data": "0",
+            "btle.data_header.cte_info_present": "0",
+            "btle.data_header.rfu": "0",
+            "btle.data_header.length": "11"
+          },
+          "btle.length": "11",
+          "btle.l2cap_index": "16",
+          "btle.connection_parameters_in": "26",
+          "btle.crc": "0x7425a1"
+        },
+        "btl2cap": {
+          "btl2cap.length": "7",
+          "btl2cap.cid": "0x0004"
+        },
+        "btatt": {
+          "btatt.opcode": "0x1b",
+          "btatt.opcode_tree": {
+            "btatt.opcode.authentication_signature": "0",
+            "btatt.opcode.command": "0",
+            "btatt.opcode.method": "0x1b"
+          },
+          "btatt.handle": "0x0034",
+          "btatt.value": "88:c2:94:eb"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-11-24",
+    "_type": "doc",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.encap_type": "161",
+          "frame.time": "Nov 24, 2026 10:05:16.617991000 CET",
+          "frame.time_utc": "Nov 24, 2026 09:05:16.617991000 UTC",
+          "frame.time_epoch": "1795511116.617991000",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.055206000",
+          "frame.time_delta_displayed": "0.055206000",
+          "frame.time_relative": "95.564241000",
+          "frame.number": "40",
+          "frame.len": "37",
+          "frame.cap_len": "37",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "bluetooth:btle_rf:btle:btl2cap:btatt"
+        },
+        "bluetooth": {
+          "bluetooth.addr": "d9:c8:5e:32:03:3e",
+          "bluetooth.src": "d9:c8:5e:32:03:3e",
+          "bluetooth.addr": "54:6c:0e:64:4b:11",
+          "bluetooth.dst": "54:6c:0e:64:4b:11"
+        },
+        "btle_rf": {
+          "btle_rf.channel": "11",
+          "btle_rf.signal_dbm": "-58",
+          "btle_rf.signed_byte_unused": "-128",
+          "btle_rf.unsigned_byte_unused": "0",
+          "btle_rf.word_unused": "0x00000000",
+          "btle_rf.flags": "0x0d03",
+          "btle_rf.flags_tree": {
+            "btle_rf.flags.dewhitened": "1",
+            "btle_rf.flags.signal_dbm_valid": "1",
+            "btle_rf.flags.noise_dbm_valid": "0",
+            "btle_rf.flags.decrypted": "0",
+            "btle_rf.flags.reference_access_address_valid": "0",
+            "btle_rf.flags.access_address_offenses_valid": "0",
+            "btle_rf.flags.channel_aliased": "0",
+            "btle_rf.pdu_type": "2",
+            "btle_rf.flags.crc_checked": "1",
+            "btle_rf.flags.crc_valid": "1",
+            "btle_rf.flags.mic_checked": "0",
+            "btle_rf.flags.mic_valid": "0",
+            "btle_rf.phy": "0"
+          }
+        },
+        "btle": {
+          "btle.access_address": "0xb68211ee",
+          "btle.master_bd_addr": "d9:c8:5e:32:03:3e",
+          "btle.slave_bd_addr": "54:6c:0e:64:4b:11",
+          "btle.data_header": {
+            "btle.data_header.llid": "0x02",
+            "btle.data_header.next_expected_sequence_number": "0",
+            "btle.data_header.next_expected_sequence_number_tree": {
+              "_ws.expert": {
+                "btle.nack": "",
+                "_ws.expert.message": "Not acknowledged",
+                "_ws.expert.severity": "4194304",
+                "_ws.expert.group": "33554432"
+              }
+            },
+            "btle.data_header.sequence_number": "0",
+            "btle.data_header.more_data": "0",
+            "btle.data_header.cte_info_present": "0",
+            "btle.data_header.rfu": "0",
+            "btle.data_header.length": "18"
+          },
+          "btle.length": "18",
+          "btle.l2cap_index": "17",
+          "btle.connection_parameters_in": "26",
+          "btle.crc": "0xc38480"
+        },
+        "btl2cap": {
+          "btl2cap.length": "14",
+          "btl2cap.cid": "0x0004"
+        },
+        "btatt": {
+          "btatt.opcode": "0x12",
+          "btatt.opcode_tree": {
+            "btatt.opcode.authentication_signature": "0",
+            "btatt.opcode.command": "0",
+            "btatt.opcode.method": "0x12"
+          },
+          "btatt.handle": "0x0037",
+          "btatt.value": "4e:eb:ca:0d:3b:6f:8a:40:59:ad:30"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-11-24",
+    "_type": "doc",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.encap_type": "161",
+          "frame.time": "Nov 24, 2026 10:05:16.648591000 CET",
+          "frame.time_utc": "Nov 24, 2026 09:05:16.648591000 UTC",
+          "frame.time_epoch": "1795511116.648591000",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.030150000",
+          "frame.time_delta_displayed": "0.030600000",
+          "frame.time_relative": "95.594841000",
+          "frame.number": "43",
+          "frame.len": "24",
+          "frame.cap_len": "24",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "bluetooth:btle_rf:btle:btl2cap:btatt"
+        },
+        "bluetooth": {
+          "bluetooth.addr": "54:6c:0e:64:4b:11",
+          "bluetooth.src": "54:6c:0e:64:4b:11",
+          "bluetooth.addr": "d9:c8:5e:32:03:3e",
+          "bluetooth.dst": "d9:c8:5e:32:03:3e"
+        },
+        "btle_rf": {
+          "btle_rf.channel": "24",
+          "btle_rf.signal_dbm": "-73",
+          "btle_rf.signed_byte_unused": "-128",
+          "btle_rf.unsigned_byte_unused": "0",
+          "btle_rf.word_unused": "0x00000000",
+          "btle_rf.flags": "0x0d83",
+          "btle_rf.flags_tree": {
+            "btle_rf.flags.dewhitened": "1",
+            "btle_rf.flags.signal_dbm_valid": "1",
+            "btle_rf.flags.noise_dbm_valid": "0",
+            "btle_rf.flags.decrypted": "0",
+            "btle_rf.flags.reference_access_address_valid": "0",
+            "btle_rf.flags.access_address_offenses_valid": "0",
+            "btle_rf.flags.channel_aliased": "0",
+            "btle_rf.pdu_type": "3",
+            "btle_rf.flags.crc_checked": "1",
+            "btle_rf.flags.crc_valid": "1",
+            "btle_rf.flags.mic_checked": "0",
+            "btle_rf.flags.mic_valid": "0",
+            "btle_rf.phy": "0"
+          }
+        },
+        "btle": {
+          "btle.access_address": "0xb68211ee",
+          "btle.master_bd_addr": "d9:c8:5e:32:03:3e",
+          "btle.slave_bd_addr": "54:6c:0e:64:4b:11",
+          "btle.data_header": {
+            "btle.data_header.llid": "0x02",
+            "btle.data_header.next_expected_sequence_number": "1",
+            "btle.data_header.next_expected_sequence_number_tree": {
+              "_ws.expert": {
+                "btle.nack": "",
+                "_ws.expert.message": "Not acknowledged",
+                "_ws.expert.severity": "4194304",
+                "_ws.expert.group": "33554432"
+              }
+            },
+            "btle.data_header.sequence_number": "0",
+            "btle.data_header.more_data": "0",
+            "btle.data_header.cte_info_present": "0",
+            "btle.data_header.rfu": "0",
+            "btle.data_header.length": "5"
+          },
+          "btle.length": "5",
+          "btle.l2cap_index": "18",
+          "btle.connection_parameters_in": "26",
+          "btle.crc": "0x26e354"
+        },
+        "btl2cap": {
+          "btl2cap.length": "1",
+          "btl2cap.cid": "0x0004"
+        },
+        "btatt": {
+          "btatt.opcode": "0x13",
+          "btatt.opcode_tree": {
+            "btatt.opcode.authentication_signature": "0",
+            "btatt.opcode.command": "0",
+            "btatt.opcode.method": "0x13"
+          },
+          "btatt.handle": "0x0037",
+          "btatt.request_in_frame": "40"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-11-24",
+    "_type": "doc",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.encap_type": "161",
+          "frame.time": "Nov 24, 2026 10:05:16.648891000 CET",
+          "frame.time_utc": "Nov 24, 2026 09:05:16.648891000 UTC",
+          "frame.time_epoch": "1795511116.648891000",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.000300000",
+          "frame.time_delta_displayed": "0.000300000",
+          "frame.time_relative": "95.595141000",
+          "frame.number": "44",
+          "frame.len": "37",
+          "frame.cap_len": "37",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "bluetooth:btle_rf:btle:btl2cap:btatt"
+        },
+        "bluetooth": {
+          "bluetooth.addr": "54:6c:0e:64:4b:11",
+          "bluetooth.src": "54:6c:0e:64:4b:11",
+          "bluetooth.addr": "d9:c8:5e:32:03:3e",
+          "bluetooth.dst": "d9:c8:5e:32:03:3e"
+        },
+        "btle_rf": {
+          "btle_rf.channel": "24",
+          "btle_rf.signal_dbm": "-73",
+          "btle_rf.signed_byte_unused": "-128",
+          "btle_rf.unsigned_byte_unused": "0",
+          "btle_rf.word_unused": "0x00000000",
+          "btle_rf.flags": "0x0d83",
+          "btle_rf.flags_tree": {
+            "btle_rf.flags.dewhitened": "1",
+            "btle_rf.flags.signal_dbm_valid": "1",
+            "btle_rf.flags.noise_dbm_valid": "0",
+            "btle_rf.flags.decrypted": "0",
+            "btle_rf.flags.reference_access_address_valid": "0",
+            "btle_rf.flags.access_address_offenses_valid": "0",
+            "btle_rf.flags.channel_aliased": "0",
+            "btle_rf.pdu_type": "3",
+            "btle_rf.flags.crc_checked": "1",
+            "btle_rf.flags.crc_valid": "1",
+            "btle_rf.flags.mic_checked": "0",
+            "btle_rf.flags.mic_valid": "0",
+            "btle_rf.phy": "0"
+          }
+        },
+        "btle": {
+          "btle.access_address": "0xb68211ee",
+          "btle.master_bd_addr": "d9:c8:5e:32:03:3e",
+          "btle.slave_bd_addr": "54:6c:0e:64:4b:11",
+          "btle.data_header": {
+            "btle.data_header.llid": "0x02",
+            "btle.data_header.next_expected_sequence_number": "1",
+            "btle.data_header.next_expected_sequence_number_tree": {
+              "_ws.expert": {
+                "btle.nack": "",
+                "_ws.expert.message": "Not acknowledged",
+                "_ws.expert.severity": "4194304",
+                "_ws.expert.group": "33554432"
+              }
+            },
+            "btle.data_header.sequence_number": "1",
+            "btle.data_header.more_data": "0",
+            "btle.data_header.cte_info_present": "0",
+            "btle.data_header.rfu": "0",
+            "btle.data_header.length": "18"
+          },
+          "btle.length": "18",
+          "btle.l2cap_index": "19",
+          "btle.connection_parameters_in": "26",
+          "btle.crc": "0x2d84df"
+        },
+        "btl2cap": {
+          "btl2cap.length": "14",
+          "btl2cap.cid": "0x0004"
+        },
+        "btatt": {
+          "btatt.opcode": "0x1b",
+          "btatt.opcode_tree": {
+            "btatt.opcode.authentication_signature": "0",
+            "btatt.opcode.command": "0",
+            "btatt.opcode.method": "0x1b"
+          },
+          "btatt.handle": "0x0039",
+          "btatt.value": "4c:eb:ca:0d:3b:6f:8a:69:48:32:a7"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-11-24",
+    "_type": "doc",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.encap_type": "161",
+          "frame.time": "Nov 24, 2026 10:05:52.151940000 CET",
+          "frame.time_utc": "Nov 24, 2026 09:05:52.151940000 UTC",
+          "frame.time_epoch": "1795511152.151940000",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.016082000",
+          "frame.time_delta_displayed": "35.503049000",
+          "frame.time_relative": "131.098190000",
+          "frame.number": "54",
+          "frame.len": "26",
+          "frame.cap_len": "26",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "bluetooth:btle_rf:btle:btl2cap:btatt"
+        },
+        "bluetooth": {
+          "bluetooth.addr": "d9:c8:5e:32:03:3e",
+          "bluetooth.src": "d9:c8:5e:32:03:3e",
+          "bluetooth.addr": "54:6c:0e:64:4b:11",
+          "bluetooth.dst": "54:6c:0e:64:4b:11"
+        },
+        "btle_rf": {
+          "btle_rf.channel": "34",
+          "btle_rf.signal_dbm": "-75",
+          "btle_rf.signed_byte_unused": "-128",
+          "btle_rf.unsigned_byte_unused": "0",
+          "btle_rf.word_unused": "0x00000000",
+          "btle_rf.flags": "0x0d03",
+          "btle_rf.flags_tree": {
+            "btle_rf.flags.dewhitened": "1",
+            "btle_rf.flags.signal_dbm_valid": "1",
+            "btle_rf.flags.noise_dbm_valid": "0",
+            "btle_rf.flags.decrypted": "0",
+            "btle_rf.flags.reference_access_address_valid": "0",
+            "btle_rf.flags.access_address_offenses_valid": "0",
+            "btle_rf.flags.channel_aliased": "0",
+            "btle_rf.pdu_type": "2",
+            "btle_rf.flags.crc_checked": "1",
+            "btle_rf.flags.crc_valid": "1",
+            "btle_rf.flags.mic_checked": "0",
+            "btle_rf.flags.mic_valid": "0",
+            "btle_rf.phy": "0"
+          }
+        },
+        "btle": {
+          "btle.access_address": "0x9b8ab41d",
+          "btle.master_bd_addr": "d9:c8:5e:32:03:3e",
+          "btle.slave_bd_addr": "54:6c:0e:64:4b:11",
+          "btle.data_header": {
+            "btle.data_header.llid": "0x02",
+            "btle.data_header.next_expected_sequence_number": "0",
+            "btle.data_header.next_expected_sequence_number_tree": {
+              "_ws.expert": {
+                "btle.nack": "",
+                "_ws.expert.message": "Not acknowledged",
+                "_ws.expert.severity": "4194304",
+                "_ws.expert.group": "33554432"
+              }
+            },
+            "btle.data_header.sequence_number": "1",
+            "btle.data_header.more_data": "0",
+            "btle.data_header.cte_info_present": "0",
+            "btle.data_header.rfu": "0",
+            "btle.data_header.length": "7"
+          },
+          "btle.length": "7",
+          "btle.l2cap_index": "22",
+          "btle.connection_parameters_in": "51",
+          "btle.crc": "0x2b49fd"
+        },
+        "btl2cap": {
+          "btl2cap.length": "3",
+          "btl2cap.cid": "0x0004"
+        },
+        "btatt": {
+          "btatt.opcode": "0x0a",
+          "btatt.opcode_tree": {
+            "btatt.opcode.authentication_signature": "0",
+            "btatt.opcode.command": "0",
+            "btatt.opcode.method": "0x0a"
+          },
+          "btatt.handle": "0x003c"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-11-24",
+    "_type": "doc",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.encap_type": "161",
+          "frame.time": "Nov 24, 2026 10:05:52.182540000 CET",
+          "frame.time_utc": "Nov 24, 2026 09:05:52.182540000 UTC",
+          "frame.time_epoch": "1795511152.182540000",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.030150000",
+          "frame.time_delta_displayed": "0.030600000",
+          "frame.time_relative": "131.128790000",
+          "frame.number": "57",
+          "frame.len": "26",
+          "frame.cap_len": "26",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "bluetooth:btle_rf:btle:btl2cap:btatt"
+        },
+        "bluetooth": {
+          "bluetooth.addr": "54:6c:0e:64:4b:11",
+          "bluetooth.src": "54:6c:0e:64:4b:11",
+          "bluetooth.addr": "d9:c8:5e:32:03:3e",
+          "bluetooth.dst": "d9:c8:5e:32:03:3e"
+        },
+        "btle_rf": {
+          "btle_rf.channel": "13",
+          "btle_rf.signal_dbm": "-64",
+          "btle_rf.signed_byte_unused": "-128",
+          "btle_rf.unsigned_byte_unused": "0",
+          "btle_rf.word_unused": "0x00000000",
+          "btle_rf.flags": "0x0d83",
+          "btle_rf.flags_tree": {
+            "btle_rf.flags.dewhitened": "1",
+            "btle_rf.flags.signal_dbm_valid": "1",
+            "btle_rf.flags.noise_dbm_valid": "0",
+            "btle_rf.flags.decrypted": "0",
+            "btle_rf.flags.reference_access_address_valid": "0",
+            "btle_rf.flags.access_address_offenses_valid": "0",
+            "btle_rf.flags.channel_aliased": "0",
+            "btle_rf.pdu_type": "3",
+            "btle_rf.flags.crc_checked": "1",
+            "btle_rf.flags.crc_valid": "1",
+            "btle_rf.flags.mic_checked": "0",
+            "btle_rf.flags.mic_valid": "0",
+            "btle_rf.phy": "0"
+          }
+        },
+        "btle": {
+          "btle.access_address": "0x9b8ab41d",
+          "btle.master_bd_addr": "d9:c8:5e:32:03:3e",
+          "btle.slave_bd_addr": "54:6c:0e:64:4b:11",
+          "btle.data_header": {
+            "btle.data_header.llid": "0x02",
+            "btle.data_header.next_expected_sequence_number": "0",
+            "btle.data_header.next_expected_sequence_number_tree": {
+              "_ws.expert": {
+                "btle.nack": "",
+                "_ws.expert.message": "Not acknowledged",
+                "_ws.expert.severity": "4194304",
+                "_ws.expert.group": "33554432"
+              }
+            },
+            "btle.data_header.sequence_number": "0",
+            "btle.data_header.more_data": "0",
+            "btle.data_header.cte_info_present": "0",
+            "btle.data_header.rfu": "0",
+            "btle.data_header.length": "7"
+          },
+          "btle.length": "7",
+          "btle.l2cap_index": "23",
+          "btle.connection_parameters_in": "51",
+          "btle.crc": "0x9db1e8"
+        },
+        "btl2cap": {
+          "btl2cap.length": "3",
+          "btl2cap.cid": "0x0004"
+        },
+        "btatt": {
+          "btatt.opcode": "0x0b",
+          "btatt.opcode_tree": {
+            "btatt.opcode.authentication_signature": "0",
+            "btatt.opcode.command": "0",
+            "btatt.opcode.method": "0x0b"
+          },
+          "btatt.handle": "0x003c",
+          "btatt.value": "20:00",
+          "btatt.request_in_frame": "54"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-11-24",
+    "_type": "doc",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.encap_type": "161",
+          "frame.time": "Nov 24, 2026 10:05:52.262134000 CET",
+          "frame.time_utc": "Nov 24, 2026 09:05:52.262134000 UTC",
+          "frame.time_epoch": "1795511152.262134000",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.030150000",
+          "frame.time_delta_displayed": "0.079594000",
+          "frame.time_relative": "131.208384000",
+          "frame.number": "60",
+          "frame.len": "28",
+          "frame.cap_len": "28",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "bluetooth:btle_rf:btle:btl2cap:btatt"
+        },
+        "bluetooth": {
+          "bluetooth.addr": "d9:c8:5e:32:03:3e",
+          "bluetooth.src": "d9:c8:5e:32:03:3e",
+          "bluetooth.addr": "54:6c:0e:64:4b:11",
+          "bluetooth.dst": "54:6c:0e:64:4b:11"
+        },
+        "btle_rf": {
+          "btle_rf.channel": "7",
+          "btle_rf.signal_dbm": "-60",
+          "btle_rf.signed_byte_unused": "-128",
+          "btle_rf.unsigned_byte_unused": "0",
+          "btle_rf.word_unused": "0x00000000",
+          "btle_rf.flags": "0x0d03",
+          "btle_rf.flags_tree": {
+            "btle_rf.flags.dewhitened": "1",
+            "btle_rf.flags.signal_dbm_valid": "1",
+            "btle_rf.flags.noise_dbm_valid": "0",
+            "btle_rf.flags.decrypted": "0",
+            "btle_rf.flags.reference_access_address_valid": "0",
+            "btle_rf.flags.access_address_offenses_valid": "0",
+            "btle_rf.flags.channel_aliased": "0",
+            "btle_rf.pdu_type": "2",
+            "btle_rf.flags.crc_checked": "1",
+            "btle_rf.flags.crc_valid": "1",
+            "btle_rf.flags.mic_checked": "0",
+            "btle_rf.flags.mic_valid": "0",
+            "btle_rf.phy": "0"
+          }
+        },
+        "btle": {
+          "btle.access_address": "0x9b8ab41d",
+          "btle.master_bd_addr": "d9:c8:5e:32:03:3e",
+          "btle.slave_bd_addr": "54:6c:0e:64:4b:11",
+          "btle.data_header": {
+            "btle.data_header.llid": "0x02",
+            "btle.data_header.next_expected_sequence_number": "1",
+            "btle.data_header.next_expected_sequence_number_tree": {
+              "_ws.expert": {
+                "btle.nack": "",
+                "_ws.expert.message": "Not acknowledged",
+                "_ws.expert.severity": "4194304",
+                "_ws.expert.group": "33554432"
+              }
+            },
+            "btle.data_header.sequence_number": "0",
+            "btle.data_header.more_data": "0",
+            "btle.data_header.cte_info_present": "0",
+            "btle.data_header.rfu": "0",
+            "btle.data_header.length": "9"
+          },
+          "btle.length": "9",
+          "btle.l2cap_index": "24",
+          "btle.connection_parameters_in": "51",
+          "btle.crc": "0xca4c57"
+        },
+        "btl2cap": {
+          "btl2cap.length": "5",
+          "btl2cap.cid": "0x0004"
+        },
+        "btatt": {
+          "btatt.opcode": "0x12",
+          "btatt.opcode_tree": {
+            "btatt.opcode.authentication_signature": "0",
+            "btatt.opcode.command": "0",
+            "btatt.opcode.method": "0x12"
+          },
+          "btatt.handle": "0x0035",
+          "btatt.value": "01:00"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-11-24",
+    "_type": "doc",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.encap_type": "161",
+          "frame.time": "Nov 24, 2026 10:05:52.262434000 CET",
+          "frame.time_utc": "Nov 24, 2026 09:05:52.262434000 UTC",
+          "frame.time_epoch": "1795511152.262434000",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.000300000",
+          "frame.time_delta_displayed": "0.000300000",
+          "frame.time_relative": "131.208684000",
+          "frame.number": "61",
+          "frame.len": "24",
+          "frame.cap_len": "24",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "bluetooth:btle_rf:btle:btl2cap:btatt"
+        },
+        "bluetooth": {
+          "bluetooth.addr": "54:6c:0e:64:4b:11",
+          "bluetooth.src": "54:6c:0e:64:4b:11",
+          "bluetooth.addr": "d9:c8:5e:32:03:3e",
+          "bluetooth.dst": "d9:c8:5e:32:03:3e"
+        },
+        "btle_rf": {
+          "btle_rf.channel": "7",
+          "btle_rf.signal_dbm": "-56",
+          "btle_rf.signed_byte_unused": "-128",
+          "btle_rf.unsigned_byte_unused": "0",
+          "btle_rf.word_unused": "0x00000000",
+          "btle_rf.flags": "0x0d83",
+          "btle_rf.flags_tree": {
+            "btle_rf.flags.dewhitened": "1",
+            "btle_rf.flags.signal_dbm_valid": "1",
+            "btle_rf.flags.noise_dbm_valid": "0",
+            "btle_rf.flags.decrypted": "0",
+            "btle_rf.flags.reference_access_address_valid": "0",
+            "btle_rf.flags.access_address_offenses_valid": "0",
+            "btle_rf.flags.channel_aliased": "0",
+            "btle_rf.pdu_type": "3",
+            "btle_rf.flags.crc_checked": "1",
+            "btle_rf.flags.crc_valid": "1",
+            "btle_rf.flags.mic_checked": "0",
+            "btle_rf.flags.mic_valid": "0",
+            "btle_rf.phy": "0"
+          }
+        },
+        "btle": {
+          "btle.access_address": "0x9b8ab41d",
+          "btle.master_bd_addr": "d9:c8:5e:32:03:3e",
+          "btle.slave_bd_addr": "54:6c:0e:64:4b:11",
+          "btle.data_header": {
+            "btle.data_header.llid": "0x02",
+            "btle.data_header.next_expected_sequence_number": "0",
+            "btle.data_header.next_expected_sequence_number_tree": {
+              "_ws.expert": {
+                "btle.nack": "",
+                "_ws.expert.message": "Not acknowledged",
+                "_ws.expert.severity": "4194304",
+                "_ws.expert.group": "33554432"
+              }
+            },
+            "btle.data_header.sequence_number": "0",
+            "btle.data_header.more_data": "0",
+            "btle.data_header.cte_info_present": "0",
+            "btle.data_header.rfu": "0",
+            "btle.data_header.length": "5"
+          },
+          "btle.length": "5",
+          "btle.l2cap_index": "25",
+          "btle.connection_parameters_in": "51",
+          "btle.crc": "0x08b5dd"
+        },
+        "btl2cap": {
+          "btl2cap.length": "1",
+          "btl2cap.cid": "0x0004"
+        },
+        "btatt": {
+          "btatt.opcode": "0x13",
+          "btatt.opcode_tree": {
+            "btatt.opcode.authentication_signature": "0",
+            "btatt.opcode.command": "0",
+            "btatt.opcode.method": "0x13"
+          },
+          "btatt.handle": "0x0035",
+          "btatt.request_in_frame": "60"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-11-24",
+    "_type": "doc",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.encap_type": "161",
+          "frame.time": "Nov 24, 2026 10:05:52.262734000 CET",
+          "frame.time_utc": "Nov 24, 2026 09:05:52.262734000 UTC",
+          "frame.time_epoch": "1795511152.262734000",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.000300000",
+          "frame.time_delta_displayed": "0.000300000",
+          "frame.time_relative": "131.208984000",
+          "frame.number": "62",
+          "frame.len": "30",
+          "frame.cap_len": "30",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "bluetooth:btle_rf:btle:btl2cap:btatt"
+        },
+        "bluetooth": {
+          "bluetooth.addr": "54:6c:0e:64:4b:11",
+          "bluetooth.src": "54:6c:0e:64:4b:11",
+          "bluetooth.addr": "d9:c8:5e:32:03:3e",
+          "bluetooth.dst": "d9:c8:5e:32:03:3e"
+        },
+        "btle_rf": {
+          "btle_rf.channel": "7",
+          "btle_rf.signal_dbm": "-75",
+          "btle_rf.signed_byte_unused": "-128",
+          "btle_rf.unsigned_byte_unused": "0",
+          "btle_rf.word_unused": "0x00000000",
+          "btle_rf.flags": "0x0d83",
+          "btle_rf.flags_tree": {
+            "btle_rf.flags.dewhitened": "1",
+            "btle_rf.flags.signal_dbm_valid": "1",
+            "btle_rf.flags.noise_dbm_valid": "0",
+            "btle_rf.flags.decrypted": "0",
+            "btle_rf.flags.reference_access_address_valid": "0",
+            "btle_rf.flags.access_address_offenses_valid": "0",
+            "btle_rf.flags.channel_aliased": "0",
+            "btle_rf.pdu_type": "3",
+            "btle_rf.flags.crc_checked": "1",
+            "btle_rf.flags.crc_valid": "1",
+            "btle_rf.flags.mic_checked": "0",
+            "btle_rf.flags.mic_valid": "0",
+            "btle_rf.phy": "0"
+          }
+        },
+        "btle": {
+          "btle.access_address": "0x9b8ab41d",
+          "btle.master_bd_addr": "d9:c8:5e:32:03:3e",
+          "btle.slave_bd_addr": "54:6c:0e:64:4b:11",
+          "btle.data_header": {
+            "btle.data_header.llid": "0x02",
+            "btle.data_header.next_expected_sequence_number": "0",
+            "btle.data_header.next_expected_sequence_number_tree": {
+              "_ws.expert": {
+                "btle.nack": "",
+                "_ws.expert.message": "Not acknowledged",
+                "_ws.expert.severity": "4194304",
+                "_ws.expert.group": "33554432"
+              }
+            },
+            "btle.data_header.sequence_number": "1",
+            "btle.data_header.more_data": "0",
+            "btle.data_header.cte_info_present": "0",
+            "btle.data_header.rfu": "0",
+            "btle.data_header.length": "11"
+          },
+          "btle.length": "11",
+          "btle.l2cap_index": "26",
+          "btle.connection_parameters_in": "51",
+          "btle.crc": "0x585957"
+        },
+        "btl2cap": {
+          "btl2cap.length": "7",
+          "btl2cap.cid": "0x0004"
+        },
+        "btatt": {
+          "btatt.opcode": "0x1b",
+          "btatt.opcode_tree": {
+            "btatt.opcode.authentication_signature": "0",
+            "btatt.opcode.command": "0",
+            "btatt.opcode.method": "0x1b"
+          },
+          "btatt.handle": "0x0034",
+          "btatt.value": "06:d9:03:94"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-11-24",
+    "_type": "doc",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.encap_type": "161",
+          "frame.time": "Nov 24, 2026 10:05:52.317514000 CET",
+          "frame.time_utc": "Nov 24, 2026 09:05:52.317514000 UTC",
+          "frame.time_epoch": "1795511152.317514000",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.054780000",
+          "frame.time_delta_displayed": "0.054780000",
+          "frame.time_relative": "131.263764000",
+          "frame.number": "63",
+          "frame.len": "37",
+          "frame.cap_len": "37",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "bluetooth:btle_rf:btle:btl2cap:btatt"
+        },
+        "bluetooth": {
+          "bluetooth.addr": "d9:c8:5e:32:03:3e",
+          "bluetooth.src": "d9:c8:5e:32:03:3e",
+          "bluetooth.addr": "54:6c:0e:64:4b:11",
+          "bluetooth.dst": "54:6c:0e:64:4b:11"
+        },
+        "btle_rf": {
+          "btle_rf.channel": "24",
+          "btle_rf.signal_dbm": "-49",
+          "btle_rf.signed_byte_unused": "-128",
+          "btle_rf.unsigned_byte_unused": "0",
+          "btle_rf.word_unused": "0x00000000",
+          "btle_rf.flags": "0x0d03",
+          "btle_rf.flags_tree": {
+            "btle_rf.flags.dewhitened": "1",
+            "btle_rf.flags.signal_dbm_valid": "1",
+            "btle_rf.flags.noise_dbm_valid": "0",
+            "btle_rf.flags.decrypted": "0",
+            "btle_rf.flags.reference_access_address_valid": "0",
+            "btle_rf.flags.access_address_offenses_valid": "0",
+            "btle_rf.flags.channel_aliased": "0",
+            "btle_rf.pdu_type": "2",
+            "btle_rf.flags.crc_checked": "1",
+            "btle_rf.flags.crc_valid": "1",
+            "btle_rf.flags.mic_checked": "0",
+            "btle_rf.flags.mic_valid": "0",
+            "btle_rf.phy": "0"
+          }
+        },
+        "btle": {
+          "btle.access_address": "0x9b8ab41d",
+          "btle.master_bd_addr": "d9:c8:5e:32:03:3e",
+          "btle.slave_bd_addr": "54:6c:0e:64:4b:11",
+          "btle.data_header": {
+            "btle.data_header.llid": "0x02",
+            "btle.data_header.next_expected_sequence_number": "1",
+            "btle.data_header.next_expected_sequence_number_tree": {
+              "_ws.expert": {
+                "btle.nack": "",
+                "_ws.expert.message": "Not acknowledged",
+                "_ws.expert.severity": "4194304",
+                "_ws.expert.group": "33554432"
+              }
+            },
+            "btle.data_header.sequence_number": "1",
+            "btle.data_header.more_data": "0",
+            "btle.data_header.cte_info_present": "0",
+            "btle.data_header.rfu": "0",
+            "btle.data_header.length": "18"
+          },
+          "btle.length": "18",
+          "btle.l2cap_index": "27",
+          "btle.connection_parameters_in": "51",
+          "btle.crc": "0x65c380"
+        },
+        "btl2cap": {
+          "btl2cap.length": "14",
+          "btl2cap.cid": "0x0004"
+        },
+        "btatt": {
+          "btatt.opcode": "0x12",
+          "btatt.opcode_tree": {
+            "btatt.opcode.authentication_signature": "0",
+            "btatt.opcode.command": "0",
+            "btatt.opcode.method": "0x12"
+          },
+          "btatt.handle": "0x0037",
+          "btatt.value": "4d:ea:ca:83:20:f8:f5:91:6d:56:29"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-11-24",
+    "_type": "doc",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.encap_type": "161",
+          "frame.time": "Nov 24, 2026 10:05:52.317815000 CET",
+          "frame.time_utc": "Nov 24, 2026 09:05:52.317815000 UTC",
+          "frame.time_epoch": "1795511152.317815000",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.000301000",
+          "frame.time_delta_displayed": "0.000301000",
+          "frame.time_relative": "131.264065000",
+          "frame.number": "64",
+          "frame.len": "24",
+          "frame.cap_len": "24",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "bluetooth:btle_rf:btle:btl2cap:btatt"
+        },
+        "bluetooth": {
+          "bluetooth.addr": "54:6c:0e:64:4b:11",
+          "bluetooth.src": "54:6c:0e:64:4b:11",
+          "bluetooth.addr": "d9:c8:5e:32:03:3e",
+          "bluetooth.dst": "d9:c8:5e:32:03:3e"
+        },
+        "btle_rf": {
+          "btle_rf.channel": "24",
+          "btle_rf.signal_dbm": "-49",
+          "btle_rf.signed_byte_unused": "-128",
+          "btle_rf.unsigned_byte_unused": "0",
+          "btle_rf.word_unused": "0x00000000",
+          "btle_rf.flags": "0x0d83",
+          "btle_rf.flags_tree": {
+            "btle_rf.flags.dewhitened": "1",
+            "btle_rf.flags.signal_dbm_valid": "1",
+            "btle_rf.flags.noise_dbm_valid": "0",
+            "btle_rf.flags.decrypted": "0",
+            "btle_rf.flags.reference_access_address_valid": "0",
+            "btle_rf.flags.access_address_offenses_valid": "0",
+            "btle_rf.flags.channel_aliased": "0",
+            "btle_rf.pdu_type": "3",
+            "btle_rf.flags.crc_checked": "1",
+            "btle_rf.flags.crc_valid": "1",
+            "btle_rf.flags.mic_checked": "0",
+            "btle_rf.flags.mic_valid": "0",
+            "btle_rf.phy": "0"
+          }
+        },
+        "btle": {
+          "btle.access_address": "0x9b8ab41d",
+          "btle.master_bd_addr": "d9:c8:5e:32:03:3e",
+          "btle.slave_bd_addr": "54:6c:0e:64:4b:11",
+          "btle.data_header": {
+            "btle.data_header.llid": "0x02",
+            "btle.data_header.next_expected_sequence_number": "1",
+            "btle.data_header.next_expected_sequence_number_tree": {
+              "_ws.expert": {
+                "btle.nack": "",
+                "_ws.expert.message": "Not acknowledged",
+                "_ws.expert.severity": "4194304",
+                "_ws.expert.group": "33554432"
+              }
+            },
+            "btle.data_header.sequence_number": "0",
+            "btle.data_header.more_data": "0",
+            "btle.data_header.cte_info_present": "0",
+            "btle.data_header.rfu": "0",
+            "btle.data_header.length": "5"
+          },
+          "btle.length": "5",
+          "btle.l2cap_index": "28",
+          "btle.connection_parameters_in": "51",
+          "btle.crc": "0x59e933"
+        },
+        "btl2cap": {
+          "btl2cap.length": "1",
+          "btl2cap.cid": "0x0004"
+        },
+        "btatt": {
+          "btatt.opcode": "0x13",
+          "btatt.opcode_tree": {
+            "btatt.opcode.authentication_signature": "0",
+            "btatt.opcode.command": "0",
+            "btatt.opcode.method": "0x13"
+          },
+          "btatt.handle": "0x0037",
+          "btatt.request_in_frame": "63"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-11-24",
+    "_type": "doc",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.encap_type": "161",
+          "frame.time": "Nov 24, 2026 10:05:52.318115000 CET",
+          "frame.time_utc": "Nov 24, 2026 09:05:52.318115000 UTC",
+          "frame.time_epoch": "1795511152.318115000",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.000300000",
+          "frame.time_delta_displayed": "0.000300000",
+          "frame.time_relative": "131.264365000",
+          "frame.number": "65",
+          "frame.len": "37",
+          "frame.cap_len": "37",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "bluetooth:btle_rf:btle:btl2cap:btatt"
+        },
+        "bluetooth": {
+          "bluetooth.addr": "54:6c:0e:64:4b:11",
+          "bluetooth.src": "54:6c:0e:64:4b:11",
+          "bluetooth.addr": "d9:c8:5e:32:03:3e",
+          "bluetooth.dst": "d9:c8:5e:32:03:3e"
+        },
+        "btle_rf": {
+          "btle_rf.channel": "24",
+          "btle_rf.signal_dbm": "-53",
+          "btle_rf.signed_byte_unused": "-128",
+          "btle_rf.unsigned_byte_unused": "0",
+          "btle_rf.word_unused": "0x00000000",
+          "btle_rf.flags": "0x0d83",
+          "btle_rf.flags_tree": {
+            "btle_rf.flags.dewhitened": "1",
+            "btle_rf.flags.signal_dbm_valid": "1",
+            "btle_rf.flags.noise_dbm_valid": "0",
+            "btle_rf.flags.decrypted": "0",
+            "btle_rf.flags.reference_access_address_valid": "0",
+            "btle_rf.flags.access_address_offenses_valid": "0",
+            "btle_rf.flags.channel_aliased": "0",
+            "btle_rf.pdu_type": "3",
+            "btle_rf.flags.crc_checked": "1",
+            "btle_rf.flags.crc_valid": "1",
+            "btle_rf.flags.mic_checked": "0",
+            "btle_rf.flags.mic_valid": "0",
+            "btle_rf.phy": "0"
+          }
+        },
+        "btle": {
+          "btle.access_address": "0x9b8ab41d",
+          "btle.master_bd_addr": "d9:c8:5e:32:03:3e",
+          "btle.slave_bd_addr": "54:6c:0e:64:4b:11",
+          "btle.data_header": {
+            "btle.data_header.llid": "0x02",
+            "btle.data_header.next_expected_sequence_number": "1",
+            "btle.data_header.next_expected_sequence_number_tree": {
+              "_ws.expert": {
+                "btle.nack": "",
+                "_ws.expert.message": "Not acknowledged",
+                "_ws.expert.severity": "4194304",
+                "_ws.expert.group": "33554432"
+              }
+            },
+            "btle.data_header.sequence_number": "1",
+            "btle.data_header.more_data": "0",
+            "btle.data_header.cte_info_present": "0",
+            "btle.data_header.rfu": "0",
+            "btle.data_header.length": "18"
+          },
+          "btle.length": "18",
+          "btle.l2cap_index": "29",
+          "btle.connection_parameters_in": "51",
+          "btle.crc": "0xa0e55e"
+        },
+        "btl2cap": {
+          "btl2cap.length": "14",
+          "btl2cap.cid": "0x0004"
+        },
+        "btatt": {
+          "btatt.opcode": "0x1b",
+          "btatt.opcode_tree": {
+            "btatt.opcode.authentication_signature": "0",
+            "btatt.opcode.command": "0",
+            "btatt.opcode.method": "0x1b"
+          },
+          "btatt.handle": "0x0039",
+          "btatt.value": "4c:ea:ca:83:20:f8:f5:25:66:21:8f"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-11-24",
+    "_type": "doc",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.encap_type": "161",
+          "frame.time": "Nov 24, 2026 10:08:13.808963000 CET",
+          "frame.time_utc": "Nov 24, 2026 09:08:13.808963000 UTC",
+          "frame.time_epoch": "1795511293.808963000",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.030150000",
+          "frame.time_delta_displayed": "141.490848000",
+          "frame.time_relative": "272.755213000",
+          "frame.number": "80",
+          "frame.len": "26",
+          "frame.cap_len": "26",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "bluetooth:btle_rf:btle:btl2cap:btatt"
+        },
+        "bluetooth": {
+          "bluetooth.addr": "d9:c8:5e:32:03:3e",
+          "bluetooth.src": "d9:c8:5e:32:03:3e",
+          "bluetooth.addr": "54:6c:0e:64:4b:11",
+          "bluetooth.dst": "54:6c:0e:64:4b:11"
+        },
+        "btle_rf": {
+          "btle_rf.channel": "34",
+          "btle_rf.signal_dbm": "-63",
+          "btle_rf.signed_byte_unused": "-128",
+          "btle_rf.unsigned_byte_unused": "0",
+          "btle_rf.word_unused": "0x00000000",
+          "btle_rf.flags": "0x0d03",
+          "btle_rf.flags_tree": {
+            "btle_rf.flags.dewhitened": "1",
+            "btle_rf.flags.signal_dbm_valid": "1",
+            "btle_rf.flags.noise_dbm_valid": "0",
+            "btle_rf.flags.decrypted": "0",
+            "btle_rf.flags.reference_access_address_valid": "0",
+            "btle_rf.flags.access_address_offenses_valid": "0",
+            "btle_rf.flags.channel_aliased": "0",
+            "btle_rf.pdu_type": "2",
+            "btle_rf.flags.crc_checked": "1",
+            "btle_rf.flags.crc_valid": "1",
+            "btle_rf.flags.mic_checked": "0",
+            "btle_rf.flags.mic_valid": "0",
+            "btle_rf.phy": "0"
+          }
+        },
+        "btle": {
+          "btle.access_address": "0xd6eef4d2",
+          "btle.master_bd_addr": "d9:c8:5e:32:03:3e",
+          "btle.slave_bd_addr": "54:6c:0e:64:4b:11",
+          "btle.data_header": {
+            "btle.data_header.llid": "0x02",
+            "btle.data_header.next_expected_sequence_number": "0",
+            "btle.data_header.next_expected_sequence_number_tree": {
+              "_ws.expert": {
+                "btle.nack": "",
+                "_ws.expert.message": "Not acknowledged",
+                "_ws.expert.severity": "4194304",
+                "_ws.expert.group": "33554432"
+              }
+            },
+            "btle.data_header.sequence_number": "1",
+            "btle.data_header.more_data": "0",
+            "btle.data_header.cte_info_present": "0",
+            "btle.data_header.rfu": "0",
+            "btle.data_header.length": "7"
+          },
+          "btle.length": "7",
+          "btle.l2cap_index": "32",
+          "btle.connection_parameters_in": "73",
+          "btle.crc": "0xcda4c6"
+        },
+        "btl2cap": {
+          "btl2cap.length": "3",
+          "btl2cap.cid": "0x0004"
+        },
+        "btatt": {
+          "btatt.opcode": "0x0a",
+          "btatt.opcode_tree": {
+            "btatt.opcode.authentication_signature": "0",
+            "btatt.opcode.command": "0",
+            "btatt.opcode.method": "0x0a"
+          },
+          "btatt.handle": "0x003c"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-11-24",
+    "_type": "doc",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.encap_type": "161",
+          "frame.time": "Nov 24, 2026 10:08:13.809263000 CET",
+          "frame.time_utc": "Nov 24, 2026 09:08:13.809263000 UTC",
+          "frame.time_epoch": "1795511293.809263000",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.000300000",
+          "frame.time_delta_displayed": "0.000300000",
+          "frame.time_relative": "272.755513000",
+          "frame.number": "81",
+          "frame.len": "26",
+          "frame.cap_len": "26",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "bluetooth:btle_rf:btle:btl2cap:btatt"
+        },
+        "bluetooth": {
+          "bluetooth.addr": "54:6c:0e:64:4b:11",
+          "bluetooth.src": "54:6c:0e:64:4b:11",
+          "bluetooth.addr": "d9:c8:5e:32:03:3e",
+          "bluetooth.dst": "d9:c8:5e:32:03:3e"
+        },
+        "btle_rf": {
+          "btle_rf.channel": "34",
+          "btle_rf.signal_dbm": "-75",
+          "btle_rf.signed_byte_unused": "-128",
+          "btle_rf.unsigned_byte_unused": "0",
+          "btle_rf.word_unused": "0x00000000",
+          "btle_rf.flags": "0x0d83",
+          "btle_rf.flags_tree": {
+            "btle_rf.flags.dewhitened": "1",
+            "btle_rf.flags.signal_dbm_valid": "1",
+            "btle_rf.flags.noise_dbm_valid": "0",
+            "btle_rf.flags.decrypted": "0",
+            "btle_rf.flags.reference_access_address_valid": "0",
+            "btle_rf.flags.access_address_offenses_valid": "0",
+            "btle_rf.flags.channel_aliased": "0",
+            "btle_rf.pdu_type": "3",
+            "btle_rf.flags.crc_checked": "1",
+            "btle_rf.flags.crc_valid": "1",
+            "btle_rf.flags.mic_checked": "0",
+            "btle_rf.flags.mic_valid": "0",
+            "btle_rf.phy": "0"
+          }
+        },
+        "btle": {
+          "btle.access_address": "0xd6eef4d2",
+          "btle.master_bd_addr": "d9:c8:5e:32:03:3e",
+          "btle.slave_bd_addr": "54:6c:0e:64:4b:11",
+          "btle.data_header": {
+            "btle.data_header.llid": "0x02",
+            "btle.data_header.next_expected_sequence_number": "1",
+            "btle.data_header.next_expected_sequence_number_tree": {
+              "_ws.expert": {
+                "btle.nack": "",
+                "_ws.expert.message": "Not acknowledged",
+                "_ws.expert.severity": "4194304",
+                "_ws.expert.group": "33554432"
+              }
+            },
+            "btle.data_header.sequence_number": "1",
+            "btle.data_header.more_data": "0",
+            "btle.data_header.cte_info_present": "0",
+            "btle.data_header.rfu": "0",
+            "btle.data_header.length": "7"
+          },
+          "btle.length": "7",
+          "btle.l2cap_index": "33",
+          "btle.connection_parameters_in": "73",
+          "btle.crc": "0xdddbfa"
+        },
+        "btl2cap": {
+          "btl2cap.length": "3",
+          "btl2cap.cid": "0x0004"
+        },
+        "btatt": {
+          "btatt.opcode": "0x0b",
+          "btatt.opcode_tree": {
+            "btatt.opcode.authentication_signature": "0",
+            "btatt.opcode.command": "0",
+            "btatt.opcode.method": "0x0b"
+          },
+          "btatt.handle": "0x003c",
+          "btatt.value": "21:00",
+          "btatt.request_in_frame": "80"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-11-24",
+    "_type": "doc",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.encap_type": "161",
+          "frame.time": "Nov 24, 2026 10:08:13.862432000 CET",
+          "frame.time_utc": "Nov 24, 2026 09:08:13.862432000 UTC",
+          "frame.time_epoch": "1795511293.862432000",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.030150000",
+          "frame.time_delta_displayed": "0.053169000",
+          "frame.time_relative": "272.808682000",
+          "frame.number": "84",
+          "frame.len": "28",
+          "frame.cap_len": "28",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "bluetooth:btle_rf:btle:btl2cap:btatt"
+        },
+        "bluetooth": {
+          "bluetooth.addr": "d9:c8:5e:32:03:3e",
+          "bluetooth.src": "d9:c8:5e:32:03:3e",
+          "bluetooth.addr": "54:6c:0e:64:4b:11",
+          "bluetooth.dst": "54:6c:0e:64:4b:11"
+        },
+        "btle_rf": {
+          "btle_rf.channel": "13",
+          "btle_rf.signal_dbm": "-62",
+          "btle_rf.signed_byte_unused": "-128",
+          "btle_rf.unsigned_byte_unused": "0",
+          "btle_rf.word_unused": "0x00000000",
+          "btle_rf.flags": "0x0d03",
+          "btle_rf.flags_tree": {
+            "btle_rf.flags.dewhitened": "1",
+            "btle_rf.flags.signal_dbm_valid": "1",
+            "btle_rf.flags.noise_dbm_valid": "0",
+            "btle_rf.flags.decrypted": "0",
+            "btle_rf.flags.reference_access_address_valid": "0",
+            "btle_rf.flags.access_address_offenses_valid": "0",
+            "btle_rf.flags.channel_aliased": "0",
+            "btle_rf.pdu_type": "2",
+            "btle_rf.flags.crc_checked": "1",
+            "btle_rf.flags.crc_valid": "1",
+            "btle_rf.flags.mic_checked": "0",
+            "btle_rf.flags.mic_valid": "0",
+            "btle_rf.phy": "0"
+          }
+        },
+        "btle": {
+          "btle.access_address": "0xd6eef4d2",
+          "btle.master_bd_addr": "d9:c8:5e:32:03:3e",
+          "btle.slave_bd_addr": "54:6c:0e:64:4b:11",
+          "btle.data_header": {
+            "btle.data_header.llid": "0x02",
+            "btle.data_header.next_expected_sequence_number": "0",
+            "btle.data_header.next_expected_sequence_number_tree": {
+              "_ws.expert": {
+                "btle.nack": "",
+                "_ws.expert.message": "Not acknowledged",
+                "_ws.expert.severity": "4194304",
+                "_ws.expert.group": "33554432"
+              }
+            },
+            "btle.data_header.sequence_number": "1",
+            "btle.data_header.more_data": "0",
+            "btle.data_header.cte_info_present": "0",
+            "btle.data_header.rfu": "0",
+            "btle.data_header.length": "9"
+          },
+          "btle.length": "9",
+          "btle.l2cap_index": "34",
+          "btle.connection_parameters_in": "73",
+          "btle.crc": "0xeab577"
+        },
+        "btl2cap": {
+          "btl2cap.length": "5",
+          "btl2cap.cid": "0x0004"
+        },
+        "btatt": {
+          "btatt.opcode": "0x12",
+          "btatt.opcode_tree": {
+            "btatt.opcode.authentication_signature": "0",
+            "btatt.opcode.command": "0",
+            "btatt.opcode.method": "0x12"
+          },
+          "btatt.handle": "0x0035",
+          "btatt.value": "01:00"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-11-24",
+    "_type": "doc",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.encap_type": "161",
+          "frame.time": "Nov 24, 2026 10:08:13.862732000 CET",
+          "frame.time_utc": "Nov 24, 2026 09:08:13.862732000 UTC",
+          "frame.time_epoch": "1795511293.862732000",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.000300000",
+          "frame.time_delta_displayed": "0.000300000",
+          "frame.time_relative": "272.808982000",
+          "frame.number": "85",
+          "frame.len": "24",
+          "frame.cap_len": "24",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "bluetooth:btle_rf:btle:btl2cap:btatt"
+        },
+        "bluetooth": {
+          "bluetooth.addr": "54:6c:0e:64:4b:11",
+          "bluetooth.src": "54:6c:0e:64:4b:11",
+          "bluetooth.addr": "d9:c8:5e:32:03:3e",
+          "bluetooth.dst": "d9:c8:5e:32:03:3e"
+        },
+        "btle_rf": {
+          "btle_rf.channel": "13",
+          "btle_rf.signal_dbm": "-50",
+          "btle_rf.signed_byte_unused": "-128",
+          "btle_rf.unsigned_byte_unused": "0",
+          "btle_rf.word_unused": "0x00000000",
+          "btle_rf.flags": "0x0d83",
+          "btle_rf.flags_tree": {
+            "btle_rf.flags.dewhitened": "1",
+            "btle_rf.flags.signal_dbm_valid": "1",
+            "btle_rf.flags.noise_dbm_valid": "0",
+            "btle_rf.flags.decrypted": "0",
+            "btle_rf.flags.reference_access_address_valid": "0",
+            "btle_rf.flags.access_address_offenses_valid": "0",
+            "btle_rf.flags.channel_aliased": "0",
+            "btle_rf.pdu_type": "3",
+            "btle_rf.flags.crc_checked": "1",
+            "btle_rf.flags.crc_valid": "1",
+            "btle_rf.flags.mic_checked": "0",
+            "btle_rf.flags.mic_valid": "0",
+            "btle_rf.phy": "0"
+          }
+        },
+        "btle": {
+          "btle.access_address": "0xd6eef4d2",
+          "btle.master_bd_addr": "d9:c8:5e:32:03:3e",
+          "btle.slave_bd_addr": "54:6c:0e:64:4b:11",
+          "btle.data_header": {
+            "btle.data_header.llid": "0x02",
+            "btle.data_header.next_expected_sequence_number": "1",
+            "btle.data_header.next_expected_sequence_number_tree": {
+              "_ws.expert": {
+                "btle.nack": "",
+                "_ws.expert.message": "Not acknowledged",
+                "_ws.expert.severity": "4194304",
+                "_ws.expert.group": "33554432"
+              }
+            },
+            "btle.data_header.sequence_number": "1",
+            "btle.data_header.more_data": "0",
+            "btle.data_header.cte_info_present": "0",
+            "btle.data_header.rfu": "0",
+            "btle.data_header.length": "5"
+          },
+          "btle.length": "5",
+          "btle.l2cap_index": "35",
+          "btle.connection_parameters_in": "73",
+          "btle.crc": "0x8876ea"
+        },
+        "btl2cap": {
+          "btl2cap.length": "1",
+          "btl2cap.cid": "0x0004"
+        },
+        "btatt": {
+          "btatt.opcode": "0x13",
+          "btatt.opcode_tree": {
+            "btatt.opcode.authentication_signature": "0",
+            "btatt.opcode.command": "0",
+            "btatt.opcode.method": "0x13"
+          },
+          "btatt.handle": "0x0035",
+          "btatt.request_in_frame": "84"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-11-24",
+    "_type": "doc",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.encap_type": "161",
+          "frame.time": "Nov 24, 2026 10:08:13.863032000 CET",
+          "frame.time_utc": "Nov 24, 2026 09:08:13.863032000 UTC",
+          "frame.time_epoch": "1795511293.863032000",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.000300000",
+          "frame.time_delta_displayed": "0.000300000",
+          "frame.time_relative": "272.809282000",
+          "frame.number": "86",
+          "frame.len": "30",
+          "frame.cap_len": "30",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "bluetooth:btle_rf:btle:btl2cap:btatt"
+        },
+        "bluetooth": {
+          "bluetooth.addr": "54:6c:0e:64:4b:11",
+          "bluetooth.src": "54:6c:0e:64:4b:11",
+          "bluetooth.addr": "d9:c8:5e:32:03:3e",
+          "bluetooth.dst": "d9:c8:5e:32:03:3e"
+        },
+        "btle_rf": {
+          "btle_rf.channel": "13",
+          "btle_rf.signal_dbm": "-49",
+          "btle_rf.signed_byte_unused": "-128",
+          "btle_rf.unsigned_byte_unused": "0",
+          "btle_rf.word_unused": "0x00000000",
+          "btle_rf.flags": "0x0d83",
+          "btle_rf.flags_tree": {
+            "btle_rf.flags.dewhitened": "1",
+            "btle_rf.flags.signal_dbm_valid": "1",
+            "btle_rf.flags.noise_dbm_valid": "0",
+            "btle_rf.flags.decrypted": "0",
+            "btle_rf.flags.reference_access_address_valid": "0",
+            "btle_rf.flags.access_address_offenses_valid": "0",
+            "btle_rf.flags.channel_aliased": "0",
+            "btle_rf.pdu_type": "3",
+            "btle_rf.flags.crc_checked": "1",
+            "btle_rf.flags.crc_valid": "1",
+            "btle_rf.flags.mic_checked": "0",
+            "btle_rf.flags.mic_valid": "0",
+            "btle_rf.phy": "0"
+          }
+        },
+        "btle": {
+          "btle.access_address": "0xd6eef4d2",
+          "btle.master_bd_addr": "d9:c8:5e:32:03:3e",
+          "btle.slave_bd_addr": "54:6c:0e:64:4b:11",
+          "btle.data_header": {
+            "btle.data_header.llid": "0x02",
+            "btle.data_header.next_expected_sequence_number": "1",
+            "btle.data_header.next_expected_sequence_number_tree": {
+              "_ws.expert": {
+                "btle.nack": "",
+                "_ws.expert.message": "Not acknowledged",
+                "_ws.expert.severity": "4194304",
+                "_ws.expert.group": "33554432"
+              }
+            },
+            "btle.data_header.sequence_number": "0",
+            "btle.data_header.more_data": "0",
+            "btle.data_header.cte_info_present": "0",
+            "btle.data_header.rfu": "0",
+            "btle.data_header.length": "11"
+          },
+          "btle.length": "11",
+          "btle.l2cap_index": "36",
+          "btle.connection_parameters_in": "73",
+          "btle.crc": "0xd9e414"
+        },
+        "btl2cap": {
+          "btl2cap.length": "7",
+          "btl2cap.cid": "0x0004"
+        },
+        "btatt": {
+          "btatt.opcode": "0x1b",
+          "btatt.opcode_tree": {
+            "btatt.opcode.authentication_signature": "0",
+            "btatt.opcode.command": "0",
+            "btatt.opcode.method": "0x1b"
+          },
+          "btatt.handle": "0x0034",
+          "btatt.value": "ba:56:d4:5f"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-11-24",
+    "_type": "doc",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.encap_type": "161",
+          "frame.time": "Nov 24, 2026 10:08:13.903559000 CET",
+          "frame.time_utc": "Nov 24, 2026 09:08:13.903559000 UTC",
+          "frame.time_epoch": "1795511293.903559000",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.040527000",
+          "frame.time_delta_displayed": "0.040527000",
+          "frame.time_relative": "272.849809000",
+          "frame.number": "87",
+          "frame.len": "37",
+          "frame.cap_len": "37",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "bluetooth:btle_rf:btle:btl2cap:btatt"
+        },
+        "bluetooth": {
+          "bluetooth.addr": "d9:c8:5e:32:03:3e",
+          "bluetooth.src": "d9:c8:5e:32:03:3e",
+          "bluetooth.addr": "54:6c:0e:64:4b:11",
+          "bluetooth.dst": "54:6c:0e:64:4b:11"
+        },
+        "btle_rf": {
+          "btle_rf.channel": "21",
+          "btle_rf.signal_dbm": "-49",
+          "btle_rf.signed_byte_unused": "-128",
+          "btle_rf.unsigned_byte_unused": "0",
+          "btle_rf.word_unused": "0x00000000",
+          "btle_rf.flags": "0x0d03",
+          "btle_rf.flags_tree": {
+            "btle_rf.flags.dewhitened": "1",
+            "btle_rf.flags.signal_dbm_valid": "1",
+            "btle_rf.flags.noise_dbm_valid": "0",
+            "btle_rf.flags.decrypted": "0",
+            "btle_rf.flags.reference_access_address_valid": "0",
+            "btle_rf.flags.access_address_offenses_valid": "0",
+            "btle_rf.flags.channel_aliased": "0",
+            "btle_rf.pdu_type": "2",
+            "btle_rf.flags.crc_checked": "1",
+            "btle_rf.flags.crc_valid": "1",
+            "btle_rf.flags.mic_checked": "0",
+            "btle_rf.flags.mic_valid": "0",
+            "btle_rf.phy": "0"
+          }
+        },
+        "btle": {
+          "btle.access_address": "0xd6eef4d2",
+          "btle.master_bd_addr": "d9:c8:5e:32:03:3e",
+          "btle.slave_bd_addr": "54:6c:0e:64:4b:11",
+          "btle.data_header": {
+            "btle.data_header.llid": "0x02",
+            "btle.data_header.next_expected_sequence_number": "0",
+            "btle.data_header.next_expected_sequence_number_tree": {
+              "_ws.expert": {
+                "btle.nack": "",
+                "_ws.expert.message": "Not acknowledged",
+                "_ws.expert.severity": "4194304",
+                "_ws.expert.group": "33554432"
+              }
+            },
+            "btle.data_header.sequence_number": "0",
+            "btle.data_header.more_data": "0",
+            "btle.data_header.cte_info_present": "0",
+            "btle.data_header.rfu": "0",
+            "btle.data_header.length": "18"
+          },
+          "btle.length": "18",
+          "btle.l2cap_index": "37",
+          "btle.connection_parameters_in": "73",
+          "btle.crc": "0x5a56dd"
+        },
+        "btl2cap": {
+          "btl2cap.length": "14",
+          "btl2cap.cid": "0x0004"
+        },
+        "btatt": {
+          "btatt.opcode": "0x12",
+          "btatt.opcode_tree": {
+            "btatt.opcode.authentication_signature": "0",
+            "btatt.opcode.command": "0",
+            "btatt.opcode.method": "0x12"
+          },
+          "btatt.handle": "0x0037",
+          "btatt.value": "4e:e9:ca:3f:af:2f:3e:dd:e0:28:e1"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-11-24",
+    "_type": "doc",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.encap_type": "161",
+          "frame.time": "Nov 24, 2026 10:08:13.903859000 CET",
+          "frame.time_utc": "Nov 24, 2026 09:08:13.903859000 UTC",
+          "frame.time_epoch": "1795511293.903859000",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.000300000",
+          "frame.time_delta_displayed": "0.000300000",
+          "frame.time_relative": "272.850109000",
+          "frame.number": "88",
+          "frame.len": "24",
+          "frame.cap_len": "24",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "bluetooth:btle_rf:btle:btl2cap:btatt"
+        },
+        "bluetooth": {
+          "bluetooth.addr": "54:6c:0e:64:4b:11",
+          "bluetooth.src": "54:6c:0e:64:4b:11",
+          "bluetooth.addr": "d9:c8:5e:32:03:3e",
+          "bluetooth.dst": "d9:c8:5e:32:03:3e"
+        },
+        "btle_rf": {
+          "btle_rf.channel": "21",
+          "btle_rf.signal_dbm": "-72",
+          "btle_rf.signed_byte_unused": "-128",
+          "btle_rf.unsigned_byte_unused": "0",
+          "btle_rf.word_unused": "0x00000000",
+          "btle_rf.flags": "0x0d83",
+          "btle_rf.flags_tree": {
+            "btle_rf.flags.dewhitened": "1",
+            "btle_rf.flags.signal_dbm_valid": "1",
+            "btle_rf.flags.noise_dbm_valid": "0",
+            "btle_rf.flags.decrypted": "0",
+            "btle_rf.flags.reference_access_address_valid": "0",
+            "btle_rf.flags.access_address_offenses_valid": "0",
+            "btle_rf.flags.channel_aliased": "0",
+            "btle_rf.pdu_type": "3",
+            "btle_rf.flags.crc_checked": "1",
+            "btle_rf.flags.crc_valid": "1",
+            "btle_rf.flags.mic_checked": "0",
+            "btle_rf.flags.mic_valid": "0",
+            "btle_rf.phy": "0"
+          }
+        },
+        "btle": {
+          "btle.access_address": "0xd6eef4d2",
+          "btle.master_bd_addr": "d9:c8:5e:32:03:3e",
+          "btle.slave_bd_addr": "54:6c:0e:64:4b:11",
+          "btle.data_header": {
+            "btle.data_header.llid": "0x02",
+            "btle.data_header.next_expected_sequence_number": "0",
+            "btle.data_header.next_expected_sequence_number_tree": {
+              "_ws.expert": {
+                "btle.nack": "",
+                "_ws.expert.message": "Not acknowledged",
+                "_ws.expert.severity": "4194304",
+                "_ws.expert.group": "33554432"
+              }
+            },
+            "btle.data_header.sequence_number": "1",
+            "btle.data_header.more_data": "0",
+            "btle.data_header.cte_info_present": "0",
+            "btle.data_header.rfu": "0",
+            "btle.data_header.length": "5"
+          },
+          "btle.length": "5",
+          "btle.l2cap_index": "38",
+          "btle.connection_parameters_in": "73",
+          "btle.crc": "0xd92a04"
+        },
+        "btl2cap": {
+          "btl2cap.length": "1",
+          "btl2cap.cid": "0x0004"
+        },
+        "btatt": {
+          "btatt.opcode": "0x13",
+          "btatt.opcode_tree": {
+            "btatt.opcode.authentication_signature": "0",
+            "btatt.opcode.command": "0",
+            "btatt.opcode.method": "0x13"
+          },
+          "btatt.handle": "0x0037",
+          "btatt.request_in_frame": "87"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-11-24",
+    "_type": "doc",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.encap_type": "161",
+          "frame.time": "Nov 24, 2026 10:08:13.904159000 CET",
+          "frame.time_utc": "Nov 24, 2026 09:08:13.904159000 UTC",
+          "frame.time_epoch": "1795511293.904159000",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.000300000",
+          "frame.time_delta_displayed": "0.000300000",
+          "frame.time_relative": "272.850409000",
+          "frame.number": "89",
+          "frame.len": "37",
+          "frame.cap_len": "37",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "bluetooth:btle_rf:btle:btl2cap:btatt"
+        },
+        "bluetooth": {
+          "bluetooth.addr": "54:6c:0e:64:4b:11",
+          "bluetooth.src": "54:6c:0e:64:4b:11",
+          "bluetooth.addr": "d9:c8:5e:32:03:3e",
+          "bluetooth.dst": "d9:c8:5e:32:03:3e"
+        },
+        "btle_rf": {
+          "btle_rf.channel": "21",
+          "btle_rf.signal_dbm": "-47",
+          "btle_rf.signed_byte_unused": "-128",
+          "btle_rf.unsigned_byte_unused": "0",
+          "btle_rf.word_unused": "0x00000000",
+          "btle_rf.flags": "0x0d83",
+          "btle_rf.flags_tree": {
+            "btle_rf.flags.dewhitened": "1",
+            "btle_rf.flags.signal_dbm_valid": "1",
+            "btle_rf.flags.noise_dbm_valid": "0",
+            "btle_rf.flags.decrypted": "0",
+            "btle_rf.flags.reference_access_address_valid": "0",
+            "btle_rf.flags.access_address_offenses_valid": "0",
+            "btle_rf.flags.channel_aliased": "0",
+            "btle_rf.pdu_type": "3",
+            "btle_rf.flags.crc_checked": "1",
+            "btle_rf.flags.crc_valid": "1",
+            "btle_rf.flags.mic_checked": "0",
+            "btle_rf.flags.mic_valid": "0",
+            "btle_rf.phy": "0"
+          }
+        },
+        "btle": {
+          "btle.access_address": "0xd6eef4d2",
+          "btle.master_bd_addr": "d9:c8:5e:32:03:3e",
+          "btle.slave_bd_addr": "54:6c:0e:64:4b:11",
+          "btle.data_header": {
+            "btle.data_header.llid": "0x02",
+            "btle.data_header.next_expected_sequence_number": "0",
+            "btle.data_header.next_expected_sequence_number_tree": {
+              "_ws.expert": {
+                "btle.nack": "",
+                "_ws.expert.message": "Not acknowledged",
+                "_ws.expert.severity": "4194304",
+                "_ws.expert.group": "33554432"
+              }
+            },
+            "btle.data_header.sequence_number": "0",
+            "btle.data_header.more_data": "0",
+            "btle.data_header.cte_info_present": "0",
+            "btle.data_header.rfu": "0",
+            "btle.data_header.length": "18"
+          },
+          "btle.length": "18",
+          "btle.l2cap_index": "39",
+          "btle.connection_parameters_in": "73",
+          "btle.crc": "0xc991ec"
+        },
+        "btl2cap": {
+          "btl2cap.length": "14",
+          "btl2cap.cid": "0x0004"
+        },
+        "btatt": {
+          "btatt.opcode": "0x1b",
+          "btatt.opcode_tree": {
+            "btatt.opcode.authentication_signature": "0",
+            "btatt.opcode.command": "0",
+            "btatt.opcode.method": "0x1b"
+          },
+          "btatt.handle": "0x0039",
+          "btatt.value": "4c:e9:ca:3f:af:2f:3e:f4:f1:b7:76"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-11-24",
+    "_type": "doc",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.encap_type": "161",
+          "frame.time": "Nov 24, 2026 10:10:26.047509000 CET",
+          "frame.time_utc": "Nov 24, 2026 09:10:26.047509000 UTC",
+          "frame.time_epoch": "1795511426.047509000",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.030150000",
+          "frame.time_delta_displayed": "132.143350000",
+          "frame.time_relative": "404.993759000",
+          "frame.number": "99",
+          "frame.len": "26",
+          "frame.cap_len": "26",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "bluetooth:btle_rf:btle:btl2cap:btatt"
+        },
+        "bluetooth": {
+          "bluetooth.addr": "d9:c8:5e:32:03:3e",
+          "bluetooth.src": "d9:c8:5e:32:03:3e",
+          "bluetooth.addr": "54:6c:0e:64:4b:11",
+          "bluetooth.dst": "54:6c:0e:64:4b:11"
+        },
+        "btle_rf": {
+          "btle_rf.channel": "29",
+          "btle_rf.signal_dbm": "-52",
+          "btle_rf.signed_byte_unused": "-128",
+          "btle_rf.unsigned_byte_unused": "0",
+          "btle_rf.word_unused": "0x00000000",
+          "btle_rf.flags": "0x0d03",
+          "btle_rf.flags_tree": {
+            "btle_rf.flags.dewhitened": "1",
+            "btle_rf.flags.signal_dbm_valid": "1",
+            "btle_rf.flags.noise_dbm_valid": "0",
+            "btle_rf.flags.decrypted": "0",
+            "btle_rf.flags.reference_access_address_valid": "0",
+            "btle_rf.flags.access_address_offenses_valid": "0",
+            "btle_rf.flags.channel_aliased": "0",
+            "btle_rf.pdu_type": "2",
+            "btle_rf.flags.crc_checked": "1",
+            "btle_rf.flags.crc_valid": "1",
+            "btle_rf.flags.mic_checked": "0",
+            "btle_rf.flags.mic_valid": "0",
+            "btle_rf.phy": "0"
+          }
+        },
+        "btle": {
+          "btle.access_address": "0x822c6b7d",
+          "btle.master_bd_addr": "d9:c8:5e:32:03:3e",
+          "btle.slave_bd_addr": "54:6c:0e:64:4b:11",
+          "btle.data_header": {
+            "btle.data_header.llid": "0x02",
+            "btle.data_header.next_expected_sequence_number": "1",
+            "btle.data_header.next_expected_sequence_number_tree": {
+              "_ws.expert": {
+                "btle.nack": "",
+                "_ws.expert.message": "Not acknowledged",
+                "_ws.expert.severity": "4194304",
+                "_ws.expert.group": "33554432"
+              }
+            },
+            "btle.data_header.sequence_number": "0",
+            "btle.data_header.more_data": "0",
+            "btle.data_header.cte_info_present": "0",
+            "btle.data_header.rfu": "0",
+            "btle.data_header.length": "7"
+          },
+          "btle.length": "7",
+          "btle.l2cap_index": "42",
+          "btle.connection_parameters_in": "94",
+          "btle.crc": "0xf72fa3"
+        },
+        "btl2cap": {
+          "btl2cap.length": "3",
+          "btl2cap.cid": "0x0004"
+        },
+        "btatt": {
+          "btatt.opcode": "0x0a",
+          "btatt.opcode_tree": {
+            "btatt.opcode.authentication_signature": "0",
+            "btatt.opcode.command": "0",
+            "btatt.opcode.method": "0x0a"
+          },
+          "btatt.handle": "0x003c"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-11-24",
+    "_type": "doc",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.encap_type": "161",
+          "frame.time": "Nov 24, 2026 10:10:26.078109000 CET",
+          "frame.time_utc": "Nov 24, 2026 09:10:26.078109000 UTC",
+          "frame.time_epoch": "1795511426.078109000",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.030150000",
+          "frame.time_delta_displayed": "0.030600000",
+          "frame.time_relative": "405.024359000",
+          "frame.number": "102",
+          "frame.len": "26",
+          "frame.cap_len": "26",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "bluetooth:btle_rf:btle:btl2cap:btatt"
+        },
+        "bluetooth": {
+          "bluetooth.addr": "54:6c:0e:64:4b:11",
+          "bluetooth.src": "54:6c:0e:64:4b:11",
+          "bluetooth.addr": "d9:c8:5e:32:03:3e",
+          "bluetooth.dst": "d9:c8:5e:32:03:3e"
+        },
+        "btle_rf": {
+          "btle_rf.channel": "38",
+          "btle_rf.signal_dbm": "-55",
+          "btle_rf.signed_byte_unused": "-128",
+          "btle_rf.unsigned_byte_unused": "0",
+          "btle_rf.word_unused": "0x00000000",
+          "btle_rf.flags": "0x0d83",
+          "btle_rf.flags_tree": {
+            "btle_rf.flags.dewhitened": "1",
+            "btle_rf.flags.signal_dbm_valid": "1",
+            "btle_rf.flags.noise_dbm_valid": "0",
+            "btle_rf.flags.decrypted": "0",
+            "btle_rf.flags.reference_access_address_valid": "0",
+            "btle_rf.flags.access_address_offenses_valid": "0",
+            "btle_rf.flags.channel_aliased": "0",
+            "btle_rf.pdu_type": "3",
+            "btle_rf.flags.crc_checked": "1",
+            "btle_rf.flags.crc_valid": "1",
+            "btle_rf.flags.mic_checked": "0",
+            "btle_rf.flags.mic_valid": "0",
+            "btle_rf.phy": "0"
+          }
+        },
+        "btle": {
+          "btle.access_address": "0x822c6b7d",
+          "btle.master_bd_addr": "d9:c8:5e:32:03:3e",
+          "btle.slave_bd_addr": "54:6c:0e:64:4b:11",
+          "btle.data_header": {
+            "btle.data_header.llid": "0x02",
+            "btle.data_header.next_expected_sequence_number": "1",
+            "btle.data_header.next_expected_sequence_number_tree": {
+              "_ws.expert": {
+                "btle.nack": "",
+                "_ws.expert.message": "Not acknowledged",
+                "_ws.expert.severity": "4194304",
+                "_ws.expert.group": "33554432"
+              }
+            },
+            "btle.data_header.sequence_number": "1",
+            "btle.data_header.more_data": "0",
+            "btle.data_header.cte_info_present": "0",
+            "btle.data_header.rfu": "0",
+            "btle.data_header.length": "7"
+          },
+          "btle.length": "7",
+          "btle.l2cap_index": "43",
+          "btle.connection_parameters_in": "94",
+          "btle.crc": "0x1a1120"
+        },
+        "btl2cap": {
+          "btl2cap.length": "3",
+          "btl2cap.cid": "0x0004"
+        },
+        "btatt": {
+          "btatt.opcode": "0x0b",
+          "btatt.opcode_tree": {
+            "btatt.opcode.authentication_signature": "0",
+            "btatt.opcode.command": "0",
+            "btatt.opcode.method": "0x0b"
+          },
+          "btatt.handle": "0x003c",
+          "btatt.value": "22:00",
+          "btatt.request_in_frame": "99"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-11-24",
+    "_type": "doc",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.encap_type": "161",
+          "frame.time": "Nov 24, 2026 10:10:26.086458000 CET",
+          "frame.time_utc": "Nov 24, 2026 09:10:26.086458000 UTC",
+          "frame.time_epoch": "1795511426.086458000",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.008349000",
+          "frame.time_delta_displayed": "0.008349000",
+          "frame.time_relative": "405.032708000",
+          "frame.number": "103",
+          "frame.len": "28",
+          "frame.cap_len": "28",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "bluetooth:btle_rf:btle:btl2cap:btatt"
+        },
+        "bluetooth": {
+          "bluetooth.addr": "d9:c8:5e:32:03:3e",
+          "bluetooth.src": "d9:c8:5e:32:03:3e",
+          "bluetooth.addr": "54:6c:0e:64:4b:11",
+          "bluetooth.dst": "54:6c:0e:64:4b:11"
+        },
+        "btle_rf": {
+          "btle_rf.channel": "9",
+          "btle_rf.signal_dbm": "-58",
+          "btle_rf.signed_byte_unused": "-128",
+          "btle_rf.unsigned_byte_unused": "0",
+          "btle_rf.word_unused": "0x00000000",
+          "btle_rf.flags": "0x0d03",
+          "btle_rf.flags_tree": {
+            "btle_rf.flags.dewhitened": "1",
+            "btle_rf.flags.signal_dbm_valid": "1",
+            "btle_rf.flags.noise_dbm_valid": "0",
+            "btle_rf.flags.decrypted": "0",
+            "btle_rf.flags.reference_access_address_valid": "0",
+            "btle_rf.flags.access_address_offenses_valid": "0",
+            "btle_rf.flags.channel_aliased": "0",
+            "btle_rf.pdu_type": "2",
+            "btle_rf.flags.crc_checked": "1",
+            "btle_rf.flags.crc_valid": "1",
+            "btle_rf.flags.mic_checked": "0",
+            "btle_rf.flags.mic_valid": "0",
+            "btle_rf.phy": "0"
+          }
+        },
+        "btle": {
+          "btle.access_address": "0x822c6b7d",
+          "btle.master_bd_addr": "d9:c8:5e:32:03:3e",
+          "btle.slave_bd_addr": "54:6c:0e:64:4b:11",
+          "btle.data_header": {
+            "btle.data_header.llid": "0x02",
+            "btle.data_header.next_expected_sequence_number": "1",
+            "btle.data_header.next_expected_sequence_number_tree": {
+              "_ws.expert": {
+                "btle.nack": "",
+                "_ws.expert.message": "Not acknowledged",
+                "_ws.expert.severity": "4194304",
+                "_ws.expert.group": "33554432"
+              }
+            },
+            "btle.data_header.sequence_number": "0",
+            "btle.data_header.more_data": "0",
+            "btle.data_header.cte_info_present": "0",
+            "btle.data_header.rfu": "0",
+            "btle.data_header.length": "9"
+          },
+          "btle.length": "9",
+          "btle.l2cap_index": "44",
+          "btle.connection_parameters_in": "94",
+          "btle.crc": "0x04310c"
+        },
+        "btl2cap": {
+          "btl2cap.length": "5",
+          "btl2cap.cid": "0x0004"
+        },
+        "btatt": {
+          "btatt.opcode": "0x12",
+          "btatt.opcode_tree": {
+            "btatt.opcode.authentication_signature": "0",
+            "btatt.opcode.command": "0",
+            "btatt.opcode.method": "0x12"
+          },
+          "btatt.handle": "0x0035",
+          "btatt.value": "01:00"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-11-24",
+    "_type": "doc",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.encap_type": "161",
+          "frame.time": "Nov 24, 2026 10:10:26.086758000 CET",
+          "frame.time_utc": "Nov 24, 2026 09:10:26.086758000 UTC",
+          "frame.time_epoch": "1795511426.086758000",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.000300000",
+          "frame.time_delta_displayed": "0.000300000",
+          "frame.time_relative": "405.033008000",
+          "frame.number": "104",
+          "frame.len": "24",
+          "frame.cap_len": "24",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "bluetooth:btle_rf:btle:btl2cap:btatt"
+        },
+        "bluetooth": {
+          "bluetooth.addr": "54:6c:0e:64:4b:11",
+          "bluetooth.src": "54:6c:0e:64:4b:11",
+          "bluetooth.addr": "d9:c8:5e:32:03:3e",
+          "bluetooth.dst": "d9:c8:5e:32:03:3e"
+        },
+        "btle_rf": {
+          "btle_rf.channel": "9",
+          "btle_rf.signal_dbm": "-73",
+          "btle_rf.signed_byte_unused": "-128",
+          "btle_rf.unsigned_byte_unused": "0",
+          "btle_rf.word_unused": "0x00000000",
+          "btle_rf.flags": "0x0d83",
+          "btle_rf.flags_tree": {
+            "btle_rf.flags.dewhitened": "1",
+            "btle_rf.flags.signal_dbm_valid": "1",
+            "btle_rf.flags.noise_dbm_valid": "0",
+            "btle_rf.flags.decrypted": "0",
+            "btle_rf.flags.reference_access_address_valid": "0",
+            "btle_rf.flags.access_address_offenses_valid": "0",
+            "btle_rf.flags.channel_aliased": "0",
+            "btle_rf.pdu_type": "3",
+            "btle_rf.flags.crc_checked": "1",
+            "btle_rf.flags.crc_valid": "1",
+            "btle_rf.flags.mic_checked": "0",
+            "btle_rf.flags.mic_valid": "0",
+            "btle_rf.phy": "0"
+          }
+        },
+        "btle": {
+          "btle.access_address": "0x822c6b7d",
+          "btle.master_bd_addr": "d9:c8:5e:32:03:3e",
+          "btle.slave_bd_addr": "54:6c:0e:64:4b:11",
+          "btle.data_header": {
+            "btle.data_header.llid": "0x02",
+            "btle.data_header.next_expected_sequence_number": "0",
+            "btle.data_header.next_expected_sequence_number_tree": {
+              "_ws.expert": {
+                "btle.nack": "",
+                "_ws.expert.message": "Not acknowledged",
+                "_ws.expert.severity": "4194304",
+                "_ws.expert.group": "33554432"
+              }
+            },
+            "btle.data_header.sequence_number": "0",
+            "btle.data_header.more_data": "0",
+            "btle.data_header.cte_info_present": "0",
+            "btle.data_header.rfu": "0",
+            "btle.data_header.length": "5"
+          },
+          "btle.length": "5",
+          "btle.l2cap_index": "45",
+          "btle.connection_parameters_in": "94",
+          "btle.crc": "0x81d182"
+        },
+        "btl2cap": {
+          "btl2cap.length": "1",
+          "btl2cap.cid": "0x0004"
+        },
+        "btatt": {
+          "btatt.opcode": "0x13",
+          "btatt.opcode_tree": {
+            "btatt.opcode.authentication_signature": "0",
+            "btatt.opcode.command": "0",
+            "btatt.opcode.method": "0x13"
+          },
+          "btatt.handle": "0x0035",
+          "btatt.request_in_frame": "103"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-11-24",
+    "_type": "doc",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.encap_type": "161",
+          "frame.time": "Nov 24, 2026 10:10:26.087058000 CET",
+          "frame.time_utc": "Nov 24, 2026 09:10:26.087058000 UTC",
+          "frame.time_epoch": "1795511426.087058000",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.000300000",
+          "frame.time_delta_displayed": "0.000300000",
+          "frame.time_relative": "405.033308000",
+          "frame.number": "105",
+          "frame.len": "30",
+          "frame.cap_len": "30",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "bluetooth:btle_rf:btle:btl2cap:btatt"
+        },
+        "bluetooth": {
+          "bluetooth.addr": "54:6c:0e:64:4b:11",
+          "bluetooth.src": "54:6c:0e:64:4b:11",
+          "bluetooth.addr": "d9:c8:5e:32:03:3e",
+          "bluetooth.dst": "d9:c8:5e:32:03:3e"
+        },
+        "btle_rf": {
+          "btle_rf.channel": "9",
+          "btle_rf.signal_dbm": "-46",
+          "btle_rf.signed_byte_unused": "-128",
+          "btle_rf.unsigned_byte_unused": "0",
+          "btle_rf.word_unused": "0x00000000",
+          "btle_rf.flags": "0x0d83",
+          "btle_rf.flags_tree": {
+            "btle_rf.flags.dewhitened": "1",
+            "btle_rf.flags.signal_dbm_valid": "1",
+            "btle_rf.flags.noise_dbm_valid": "0",
+            "btle_rf.flags.decrypted": "0",
+            "btle_rf.flags.reference_access_address_valid": "0",
+            "btle_rf.flags.access_address_offenses_valid": "0",
+            "btle_rf.flags.channel_aliased": "0",
+            "btle_rf.pdu_type": "3",
+            "btle_rf.flags.crc_checked": "1",
+            "btle_rf.flags.crc_valid": "1",
+            "btle_rf.flags.mic_checked": "0",
+            "btle_rf.flags.mic_valid": "0",
+            "btle_rf.phy": "0"
+          }
+        },
+        "btle": {
+          "btle.access_address": "0x822c6b7d",
+          "btle.master_bd_addr": "d9:c8:5e:32:03:3e",
+          "btle.slave_bd_addr": "54:6c:0e:64:4b:11",
+          "btle.data_header": {
+            "btle.data_header.llid": "0x02",
+            "btle.data_header.next_expected_sequence_number": "0",
+            "btle.data_header.next_expected_sequence_number_tree": {
+              "_ws.expert": {
+                "btle.nack": "",
+                "_ws.expert.message": "Not acknowledged",
+                "_ws.expert.severity": "4194304",
+                "_ws.expert.group": "33554432"
+              }
+            },
+            "btle.data_header.sequence_number": "1",
+            "btle.data_header.more_data": "0",
+            "btle.data_header.cte_info_present": "0",
+            "btle.data_header.rfu": "0",
+            "btle.data_header.length": "11"
+          },
+          "btle.length": "11",
+          "btle.l2cap_index": "46",
+          "btle.connection_parameters_in": "94",
+          "btle.crc": "0xcda9ec"
+        },
+        "btl2cap": {
+          "btl2cap.length": "7",
+          "btl2cap.cid": "0x0004"
+        },
+        "btatt": {
+          "btatt.opcode": "0x1b",
+          "btatt.opcode_tree": {
+            "btatt.opcode.authentication_signature": "0",
+            "btatt.opcode.command": "0",
+            "btatt.opcode.method": "0x1b"
+          },
+          "btatt.handle": "0x0034",
+          "btatt.value": "3d:76:e0:3e"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-11-24",
+    "_type": "doc",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.encap_type": "161",
+          "frame.time": "Nov 24, 2026 10:10:26.091827000 CET",
+          "frame.time_utc": "Nov 24, 2026 09:10:26.091827000 UTC",
+          "frame.time_epoch": "1795511426.091827000",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.004769000",
+          "frame.time_delta_displayed": "0.004769000",
+          "frame.time_relative": "405.038077000",
+          "frame.number": "106",
+          "frame.len": "37",
+          "frame.cap_len": "37",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "bluetooth:btle_rf:btle:btl2cap:btatt"
+        },
+        "bluetooth": {
+          "bluetooth.addr": "d9:c8:5e:32:03:3e",
+          "bluetooth.src": "d9:c8:5e:32:03:3e",
+          "bluetooth.addr": "54:6c:0e:64:4b:11",
+          "bluetooth.dst": "54:6c:0e:64:4b:11"
+        },
+        "btle_rf": {
+          "btle_rf.channel": "19",
+          "btle_rf.signal_dbm": "-59",
+          "btle_rf.signed_byte_unused": "-128",
+          "btle_rf.unsigned_byte_unused": "0",
+          "btle_rf.word_unused": "0x00000000",
+          "btle_rf.flags": "0x0d03",
+          "btle_rf.flags_tree": {
+            "btle_rf.flags.dewhitened": "1",
+            "btle_rf.flags.signal_dbm_valid": "1",
+            "btle_rf.flags.noise_dbm_valid": "0",
+            "btle_rf.flags.decrypted": "0",
+            "btle_rf.flags.reference_access_address_valid": "0",
+            "btle_rf.flags.access_address_offenses_valid": "0",
+            "btle_rf.flags.channel_aliased": "0",
+            "btle_rf.pdu_type": "2",
+            "btle_rf.flags.crc_checked": "1",
+            "btle_rf.flags.crc_valid": "1",
+            "btle_rf.flags.mic_checked": "0",
+            "btle_rf.flags.mic_valid": "0",
+            "btle_rf.phy": "0"
+          }
+        },
+        "btle": {
+          "btle.access_address": "0x822c6b7d",
+          "btle.master_bd_addr": "d9:c8:5e:32:03:3e",
+          "btle.slave_bd_addr": "54:6c:0e:64:4b:11",
+          "btle.data_header": {
+            "btle.data_header.llid": "0x02",
+            "btle.data_header.next_expected_sequence_number": "1",
+            "btle.data_header.next_expected_sequence_number_tree": {
+              "_ws.expert": {
+                "btle.nack": "",
+                "_ws.expert.message": "Not acknowledged",
+                "_ws.expert.severity": "4194304",
+                "_ws.expert.group": "33554432"
+              }
+            },
+            "btle.data_header.sequence_number": "1",
+            "btle.data_header.more_data": "0",
+            "btle.data_header.cte_info_present": "0",
+            "btle.data_header.rfu": "0",
+            "btle.data_header.length": "18"
+          },
+          "btle.length": "18",
+          "btle.l2cap_index": "47",
+          "btle.connection_parameters_in": "94",
+          "btle.crc": "0x99a81c"
+        },
+        "btl2cap": {
+          "btl2cap.length": "14",
+          "btl2cap.cid": "0x0004"
+        },
+        "btatt": {
+          "btatt.opcode": "0x12",
+          "btatt.opcode_tree": {
+            "btatt.opcode.authentication_signature": "0",
+            "btatt.opcode.command": "0",
+            "btatt.opcode.method": "0x12"
+          },
+          "btatt.handle": "0x0037",
+          "btatt.value": "4d:e8:ca:b8:8f:1b:5f:be:43:c0:d2"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-11-24",
+    "_type": "doc",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.encap_type": "161",
+          "frame.time": "Nov 24, 2026 10:10:26.092127000 CET",
+          "frame.time_utc": "Nov 24, 2026 09:10:26.092127000 UTC",
+          "frame.time_epoch": "1795511426.092127000",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.000300000",
+          "frame.time_delta_displayed": "0.000300000",
+          "frame.time_relative": "405.038377000",
+          "frame.number": "107",
+          "frame.len": "24",
+          "frame.cap_len": "24",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "bluetooth:btle_rf:btle:btl2cap:btatt"
+        },
+        "bluetooth": {
+          "bluetooth.addr": "54:6c:0e:64:4b:11",
+          "bluetooth.src": "54:6c:0e:64:4b:11",
+          "bluetooth.addr": "d9:c8:5e:32:03:3e",
+          "bluetooth.dst": "d9:c8:5e:32:03:3e"
+        },
+        "btle_rf": {
+          "btle_rf.channel": "19",
+          "btle_rf.signal_dbm": "-51",
+          "btle_rf.signed_byte_unused": "-128",
+          "btle_rf.unsigned_byte_unused": "0",
+          "btle_rf.word_unused": "0x00000000",
+          "btle_rf.flags": "0x0d83",
+          "btle_rf.flags_tree": {
+            "btle_rf.flags.dewhitened": "1",
+            "btle_rf.flags.signal_dbm_valid": "1",
+            "btle_rf.flags.noise_dbm_valid": "0",
+            "btle_rf.flags.decrypted": "0",
+            "btle_rf.flags.reference_access_address_valid": "0",
+            "btle_rf.flags.access_address_offenses_valid": "0",
+            "btle_rf.flags.channel_aliased": "0",
+            "btle_rf.pdu_type": "3",
+            "btle_rf.flags.crc_checked": "1",
+            "btle_rf.flags.crc_valid": "1",
+            "btle_rf.flags.mic_checked": "0",
+            "btle_rf.flags.mic_valid": "0",
+            "btle_rf.phy": "0"
+          }
+        },
+        "btle": {
+          "btle.access_address": "0x822c6b7d",
+          "btle.master_bd_addr": "d9:c8:5e:32:03:3e",
+          "btle.slave_bd_addr": "54:6c:0e:64:4b:11",
+          "btle.data_header": {
+            "btle.data_header.llid": "0x02",
+            "btle.data_header.next_expected_sequence_number": "1",
+            "btle.data_header.next_expected_sequence_number_tree": {
+              "_ws.expert": {
+                "btle.nack": "",
+                "_ws.expert.message": "Not acknowledged",
+                "_ws.expert.severity": "4194304",
+                "_ws.expert.group": "33554432"
+              }
+            },
+            "btle.data_header.sequence_number": "0",
+            "btle.data_header.more_data": "0",
+            "btle.data_header.cte_info_present": "0",
+            "btle.data_header.rfu": "0",
+            "btle.data_header.length": "5"
+          },
+          "btle.length": "5",
+          "btle.l2cap_index": "48",
+          "btle.connection_parameters_in": "94",
+          "btle.crc": "0xd08d6c"
+        },
+        "btl2cap": {
+          "btl2cap.length": "1",
+          "btl2cap.cid": "0x0004"
+        },
+        "btatt": {
+          "btatt.opcode": "0x13",
+          "btatt.opcode_tree": {
+            "btatt.opcode.authentication_signature": "0",
+            "btatt.opcode.command": "0",
+            "btatt.opcode.method": "0x13"
+          },
+          "btatt.handle": "0x0037",
+          "btatt.request_in_frame": "106"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-11-24",
+    "_type": "doc",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.encap_type": "161",
+          "frame.time": "Nov 24, 2026 10:10:26.092427000 CET",
+          "frame.time_utc": "Nov 24, 2026 09:10:26.092427000 UTC",
+          "frame.time_epoch": "1795511426.092427000",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.000300000",
+          "frame.time_delta_displayed": "0.000300000",
+          "frame.time_relative": "405.038677000",
+          "frame.number": "108",
+          "frame.len": "37",
+          "frame.cap_len": "37",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "bluetooth:btle_rf:btle:btl2cap:btatt"
+        },
+        "bluetooth": {
+          "bluetooth.addr": "54:6c:0e:64:4b:11",
+          "bluetooth.src": "54:6c:0e:64:4b:11",
+          "bluetooth.addr": "d9:c8:5e:32:03:3e",
+          "bluetooth.dst": "d9:c8:5e:32:03:3e"
+        },
+        "btle_rf": {
+          "btle_rf.channel": "19",
+          "btle_rf.signal_dbm": "-50",
+          "btle_rf.signed_byte_unused": "-128",
+          "btle_rf.unsigned_byte_unused": "0",
+          "btle_rf.word_unused": "0x00000000",
+          "btle_rf.flags": "0x0d83",
+          "btle_rf.flags_tree": {
+            "btle_rf.flags.dewhitened": "1",
+            "btle_rf.flags.signal_dbm_valid": "1",
+            "btle_rf.flags.noise_dbm_valid": "0",
+            "btle_rf.flags.decrypted": "0",
+            "btle_rf.flags.reference_access_address_valid": "0",
+            "btle_rf.flags.access_address_offenses_valid": "0",
+            "btle_rf.flags.channel_aliased": "0",
+            "btle_rf.pdu_type": "3",
+            "btle_rf.flags.crc_checked": "1",
+            "btle_rf.flags.crc_valid": "1",
+            "btle_rf.flags.mic_checked": "0",
+            "btle_rf.flags.mic_valid": "0",
+            "btle_rf.phy": "0"
+          }
+        },
+        "btle": {
+          "btle.access_address": "0x822c6b7d",
+          "btle.master_bd_addr": "d9:c8:5e:32:03:3e",
+          "btle.slave_bd_addr": "54:6c:0e:64:4b:11",
+          "btle.data_header": {
+            "btle.data_header.llid": "0x02",
+            "btle.data_header.next_expected_sequence_number": "1",
+            "btle.data_header.next_expected_sequence_number_tree": {
+              "_ws.expert": {
+                "btle.nack": "",
+                "_ws.expert.message": "Not acknowledged",
+                "_ws.expert.severity": "4194304",
+                "_ws.expert.group": "33554432"
+              }
+            },
+            "btle.data_header.sequence_number": "1",
+            "btle.data_header.more_data": "0",
+            "btle.data_header.cte_info_present": "0",
+            "btle.data_header.rfu": "0",
+            "btle.data_header.length": "18"
+          },
+          "btle.length": "18",
+          "btle.l2cap_index": "49",
+          "btle.connection_parameters_in": "94",
+          "btle.crc": "0x5c8ec2"
+        },
+        "btl2cap": {
+          "btl2cap.length": "14",
+          "btl2cap.cid": "0x0004"
+        },
+        "btatt": {
+          "btatt.opcode": "0x1b",
+          "btatt.opcode_tree": {
+            "btatt.opcode.authentication_signature": "0",
+            "btatt.opcode.command": "0",
+            "btatt.opcode.method": "0x1b"
+          },
+          "btatt.handle": "0x0039",
+          "btatt.value": "4c:e8:ca:b8:8f:1b:5f:0a:48:b7:74"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-11-24",
+    "_type": "doc",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.encap_type": "161",
+          "frame.time": "Nov 24, 2026 10:13:39.744171000 CET",
+          "frame.time_utc": "Nov 24, 2026 09:13:39.744171000 UTC",
+          "frame.time_epoch": "1795511619.744171000",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.027270000",
+          "frame.time_delta_displayed": "193.651744000",
+          "frame.time_relative": "598.690421000",
+          "frame.number": "121",
+          "frame.len": "26",
+          "frame.cap_len": "26",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "bluetooth:btle_rf:btle:btl2cap:btatt"
+        },
+        "bluetooth": {
+          "bluetooth.addr": "d9:c8:5e:32:03:3e",
+          "bluetooth.src": "d9:c8:5e:32:03:3e",
+          "bluetooth.addr": "54:6c:0e:64:4b:11",
+          "bluetooth.dst": "54:6c:0e:64:4b:11"
+        },
+        "btle_rf": {
+          "btle_rf.channel": "28",
+          "btle_rf.signal_dbm": "-67",
+          "btle_rf.signed_byte_unused": "-128",
+          "btle_rf.unsigned_byte_unused": "0",
+          "btle_rf.word_unused": "0x00000000",
+          "btle_rf.flags": "0x0d03",
+          "btle_rf.flags_tree": {
+            "btle_rf.flags.dewhitened": "1",
+            "btle_rf.flags.signal_dbm_valid": "1",
+            "btle_rf.flags.noise_dbm_valid": "0",
+            "btle_rf.flags.decrypted": "0",
+            "btle_rf.flags.reference_access_address_valid": "0",
+            "btle_rf.flags.access_address_offenses_valid": "0",
+            "btle_rf.flags.channel_aliased": "0",
+            "btle_rf.pdu_type": "2",
+            "btle_rf.flags.crc_checked": "1",
+            "btle_rf.flags.crc_valid": "1",
+            "btle_rf.flags.mic_checked": "0",
+            "btle_rf.flags.mic_valid": "0",
+            "btle_rf.phy": "0"
+          }
+        },
+        "btle": {
+          "btle.access_address": "0xd4b52a2b",
+          "btle.master_bd_addr": "d9:c8:5e:32:03:3e",
+          "btle.slave_bd_addr": "54:6c:0e:64:4b:11",
+          "btle.data_header": {
+            "btle.data_header.llid": "0x02",
+            "btle.data_header.next_expected_sequence_number": "0",
+            "btle.data_header.next_expected_sequence_number_tree": {
+              "_ws.expert": {
+                "btle.nack": "",
+                "_ws.expert.message": "Not acknowledged",
+                "_ws.expert.severity": "4194304",
+                "_ws.expert.group": "33554432"
+              }
+            },
+            "btle.data_header.sequence_number": "1",
+            "btle.data_header.more_data": "0",
+            "btle.data_header.cte_info_present": "0",
+            "btle.data_header.rfu": "0",
+            "btle.data_header.length": "7"
+          },
+          "btle.length": "7",
+          "btle.l2cap_index": "52",
+          "btle.connection_parameters_in": "118",
+          "btle.crc": "0xc5c553"
+        },
+        "btl2cap": {
+          "btl2cap.length": "3",
+          "btl2cap.cid": "0x0004"
+        },
+        "btatt": {
+          "btatt.opcode": "0x0a",
+          "btatt.opcode_tree": {
+            "btatt.opcode.authentication_signature": "0",
+            "btatt.opcode.command": "0",
+            "btatt.opcode.method": "0x0a"
+          },
+          "btatt.handle": "0x003c"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-11-24",
+    "_type": "doc",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.encap_type": "161",
+          "frame.time": "Nov 24, 2026 10:13:39.744471000 CET",
+          "frame.time_utc": "Nov 24, 2026 09:13:39.744471000 UTC",
+          "frame.time_epoch": "1795511619.744471000",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.000300000",
+          "frame.time_delta_displayed": "0.000300000",
+          "frame.time_relative": "598.690721000",
+          "frame.number": "122",
+          "frame.len": "26",
+          "frame.cap_len": "26",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "bluetooth:btle_rf:btle:btl2cap:btatt"
+        },
+        "bluetooth": {
+          "bluetooth.addr": "54:6c:0e:64:4b:11",
+          "bluetooth.src": "54:6c:0e:64:4b:11",
+          "bluetooth.addr": "d9:c8:5e:32:03:3e",
+          "bluetooth.dst": "d9:c8:5e:32:03:3e"
+        },
+        "btle_rf": {
+          "btle_rf.channel": "28",
+          "btle_rf.signal_dbm": "-66",
+          "btle_rf.signed_byte_unused": "-128",
+          "btle_rf.unsigned_byte_unused": "0",
+          "btle_rf.word_unused": "0x00000000",
+          "btle_rf.flags": "0x0d83",
+          "btle_rf.flags_tree": {
+            "btle_rf.flags.dewhitened": "1",
+            "btle_rf.flags.signal_dbm_valid": "1",
+            "btle_rf.flags.noise_dbm_valid": "0",
+            "btle_rf.flags.decrypted": "0",
+            "btle_rf.flags.reference_access_address_valid": "0",
+            "btle_rf.flags.access_address_offenses_valid": "0",
+            "btle_rf.flags.channel_aliased": "0",
+            "btle_rf.pdu_type": "3",
+            "btle_rf.flags.crc_checked": "1",
+            "btle_rf.flags.crc_valid": "1",
+            "btle_rf.flags.mic_checked": "0",
+            "btle_rf.flags.mic_valid": "0",
+            "btle_rf.phy": "0"
+          }
+        },
+        "btle": {
+          "btle.access_address": "0xd4b52a2b",
+          "btle.master_bd_addr": "d9:c8:5e:32:03:3e",
+          "btle.slave_bd_addr": "54:6c:0e:64:4b:11",
+          "btle.data_header": {
+            "btle.data_header.llid": "0x02",
+            "btle.data_header.next_expected_sequence_number": "1",
+            "btle.data_header.next_expected_sequence_number_tree": {
+              "_ws.expert": {
+                "btle.nack": "",
+                "_ws.expert.message": "Not acknowledged",
+                "_ws.expert.severity": "4194304",
+                "_ws.expert.group": "33554432"
+              }
+            },
+            "btle.data_header.sequence_number": "1",
+            "btle.data_header.more_data": "0",
+            "btle.data_header.cte_info_present": "0",
+            "btle.data_header.rfu": "0",
+            "btle.data_header.length": "7"
+          },
+          "btle.length": "7",
+          "btle.l2cap_index": "53",
+          "btle.connection_parameters_in": "118",
+          "btle.crc": "0x8e7cf9"
+        },
+        "btl2cap": {
+          "btl2cap.length": "3",
+          "btl2cap.cid": "0x0004"
+        },
+        "btatt": {
+          "btatt.opcode": "0x0b",
+          "btatt.opcode_tree": {
+            "btatt.opcode.authentication_signature": "0",
+            "btatt.opcode.command": "0",
+            "btatt.opcode.method": "0x0b"
+          },
+          "btatt.handle": "0x003c",
+          "btatt.value": "23:00",
+          "btatt.request_in_frame": "121"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-11-24",
+    "_type": "doc",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.encap_type": "161",
+          "frame.time": "Nov 24, 2026 10:13:39.750833000 CET",
+          "frame.time_utc": "Nov 24, 2026 09:13:39.750833000 UTC",
+          "frame.time_epoch": "1795511619.750833000",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.006362000",
+          "frame.time_delta_displayed": "0.006362000",
+          "frame.time_relative": "598.697083000",
+          "frame.number": "123",
+          "frame.len": "28",
+          "frame.cap_len": "28",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "bluetooth:btle_rf:btle:btl2cap:btatt"
+        },
+        "bluetooth": {
+          "bluetooth.addr": "d9:c8:5e:32:03:3e",
+          "bluetooth.src": "d9:c8:5e:32:03:3e",
+          "bluetooth.addr": "54:6c:0e:64:4b:11",
+          "bluetooth.dst": "54:6c:0e:64:4b:11"
+        },
+        "btle_rf": {
+          "btle_rf.channel": "3",
+          "btle_rf.signal_dbm": "-48",
+          "btle_rf.signed_byte_unused": "-128",
+          "btle_rf.unsigned_byte_unused": "0",
+          "btle_rf.word_unused": "0x00000000",
+          "btle_rf.flags": "0x0d03",
+          "btle_rf.flags_tree": {
+            "btle_rf.flags.dewhitened": "1",
+            "btle_rf.flags.signal_dbm_valid": "1",
+            "btle_rf.flags.noise_dbm_valid": "0",
+            "btle_rf.flags.decrypted": "0",
+            "btle_rf.flags.reference_access_address_valid": "0",
+            "btle_rf.flags.access_address_offenses_valid": "0",
+            "btle_rf.flags.channel_aliased": "0",
+            "btle_rf.pdu_type": "2",
+            "btle_rf.flags.crc_checked": "1",
+            "btle_rf.flags.crc_valid": "1",
+            "btle_rf.flags.mic_checked": "0",
+            "btle_rf.flags.mic_valid": "0",
+            "btle_rf.phy": "0"
+          }
+        },
+        "btle": {
+          "btle.access_address": "0xd4b52a2b",
+          "btle.master_bd_addr": "d9:c8:5e:32:03:3e",
+          "btle.slave_bd_addr": "54:6c:0e:64:4b:11",
+          "btle.data_header": {
+            "btle.data_header.llid": "0x02",
+            "btle.data_header.next_expected_sequence_number": "1",
+            "btle.data_header.next_expected_sequence_number_tree": {
+              "_ws.expert": {
+                "btle.nack": "",
+                "_ws.expert.message": "Not acknowledged",
+                "_ws.expert.severity": "4194304",
+                "_ws.expert.group": "33554432"
+              }
+            },
+            "btle.data_header.sequence_number": "0",
+            "btle.data_header.more_data": "0",
+            "btle.data_header.cte_info_present": "0",
+            "btle.data_header.rfu": "0",
+            "btle.data_header.length": "9"
+          },
+          "btle.length": "9",
+          "btle.l2cap_index": "54",
+          "btle.connection_parameters_in": "118",
+          "btle.crc": "0x13a27b"
+        },
+        "btl2cap": {
+          "btl2cap.length": "5",
+          "btl2cap.cid": "0x0004"
+        },
+        "btatt": {
+          "btatt.opcode": "0x12",
+          "btatt.opcode_tree": {
+            "btatt.opcode.authentication_signature": "0",
+            "btatt.opcode.command": "0",
+            "btatt.opcode.method": "0x12"
+          },
+          "btatt.handle": "0x0035",
+          "btatt.value": "01:00"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-11-24",
+    "_type": "doc",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.encap_type": "161",
+          "frame.time": "Nov 24, 2026 10:13:39.751132000 CET",
+          "frame.time_utc": "Nov 24, 2026 09:13:39.751132000 UTC",
+          "frame.time_epoch": "1795511619.751132000",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.000299000",
+          "frame.time_delta_displayed": "0.000299000",
+          "frame.time_relative": "598.697382000",
+          "frame.number": "124",
+          "frame.len": "24",
+          "frame.cap_len": "24",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "bluetooth:btle_rf:btle:btl2cap:btatt"
+        },
+        "bluetooth": {
+          "bluetooth.addr": "54:6c:0e:64:4b:11",
+          "bluetooth.src": "54:6c:0e:64:4b:11",
+          "bluetooth.addr": "d9:c8:5e:32:03:3e",
+          "bluetooth.dst": "d9:c8:5e:32:03:3e"
+        },
+        "btle_rf": {
+          "btle_rf.channel": "3",
+          "btle_rf.signal_dbm": "-68",
+          "btle_rf.signed_byte_unused": "-128",
+          "btle_rf.unsigned_byte_unused": "0",
+          "btle_rf.word_unused": "0x00000000",
+          "btle_rf.flags": "0x0d83",
+          "btle_rf.flags_tree": {
+            "btle_rf.flags.dewhitened": "1",
+            "btle_rf.flags.signal_dbm_valid": "1",
+            "btle_rf.flags.noise_dbm_valid": "0",
+            "btle_rf.flags.decrypted": "0",
+            "btle_rf.flags.reference_access_address_valid": "0",
+            "btle_rf.flags.access_address_offenses_valid": "0",
+            "btle_rf.flags.channel_aliased": "0",
+            "btle_rf.pdu_type": "3",
+            "btle_rf.flags.crc_checked": "1",
+            "btle_rf.flags.crc_valid": "1",
+            "btle_rf.flags.mic_checked": "0",
+            "btle_rf.flags.mic_valid": "0",
+            "btle_rf.phy": "0"
+          }
+        },
+        "btle": {
+          "btle.access_address": "0xd4b52a2b",
+          "btle.master_bd_addr": "d9:c8:5e:32:03:3e",
+          "btle.slave_bd_addr": "54:6c:0e:64:4b:11",
+          "btle.data_header": {
+            "btle.data_header.llid": "0x02",
+            "btle.data_header.next_expected_sequence_number": "0",
+            "btle.data_header.next_expected_sequence_number_tree": {
+              "_ws.expert": {
+                "btle.nack": "",
+                "_ws.expert.message": "Not acknowledged",
+                "_ws.expert.severity": "4194304",
+                "_ws.expert.group": "33554432"
+              }
+            },
+            "btle.data_header.sequence_number": "0",
+            "btle.data_header.more_data": "0",
+            "btle.data_header.cte_info_present": "0",
+            "btle.data_header.rfu": "0",
+            "btle.data_header.length": "5"
+          },
+          "btle.length": "5",
+          "btle.l2cap_index": "55",
+          "btle.connection_parameters_in": "118",
+          "btle.crc": "0x7b3e80"
+        },
+        "btl2cap": {
+          "btl2cap.length": "1",
+          "btl2cap.cid": "0x0004"
+        },
+        "btatt": {
+          "btatt.opcode": "0x13",
+          "btatt.opcode_tree": {
+            "btatt.opcode.authentication_signature": "0",
+            "btatt.opcode.command": "0",
+            "btatt.opcode.method": "0x13"
+          },
+          "btatt.handle": "0x0035",
+          "btatt.request_in_frame": "123"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-11-24",
+    "_type": "doc",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.encap_type": "161",
+          "frame.time": "Nov 24, 2026 10:13:39.751432000 CET",
+          "frame.time_utc": "Nov 24, 2026 09:13:39.751432000 UTC",
+          "frame.time_epoch": "1795511619.751432000",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.000300000",
+          "frame.time_delta_displayed": "0.000300000",
+          "frame.time_relative": "598.697682000",
+          "frame.number": "125",
+          "frame.len": "30",
+          "frame.cap_len": "30",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "bluetooth:btle_rf:btle:btl2cap:btatt"
+        },
+        "bluetooth": {
+          "bluetooth.addr": "54:6c:0e:64:4b:11",
+          "bluetooth.src": "54:6c:0e:64:4b:11",
+          "bluetooth.addr": "d9:c8:5e:32:03:3e",
+          "bluetooth.dst": "d9:c8:5e:32:03:3e"
+        },
+        "btle_rf": {
+          "btle_rf.channel": "3",
+          "btle_rf.signal_dbm": "-75",
+          "btle_rf.signed_byte_unused": "-128",
+          "btle_rf.unsigned_byte_unused": "0",
+          "btle_rf.word_unused": "0x00000000",
+          "btle_rf.flags": "0x0d83",
+          "btle_rf.flags_tree": {
+            "btle_rf.flags.dewhitened": "1",
+            "btle_rf.flags.signal_dbm_valid": "1",
+            "btle_rf.flags.noise_dbm_valid": "0",
+            "btle_rf.flags.decrypted": "0",
+            "btle_rf.flags.reference_access_address_valid": "0",
+            "btle_rf.flags.access_address_offenses_valid": "0",
+            "btle_rf.flags.channel_aliased": "0",
+            "btle_rf.pdu_type": "3",
+            "btle_rf.flags.crc_checked": "1",
+            "btle_rf.flags.crc_valid": "1",
+            "btle_rf.flags.mic_checked": "0",
+            "btle_rf.flags.mic_valid": "0",
+            "btle_rf.phy": "0"
+          }
+        },
+        "btle": {
+          "btle.access_address": "0xd4b52a2b",
+          "btle.master_bd_addr": "d9:c8:5e:32:03:3e",
+          "btle.slave_bd_addr": "54:6c:0e:64:4b:11",
+          "btle.data_header": {
+            "btle.data_header.llid": "0x02",
+            "btle.data_header.next_expected_sequence_number": "0",
+            "btle.data_header.next_expected_sequence_number_tree": {
+              "_ws.expert": {
+                "btle.nack": "",
+                "_ws.expert.message": "Not acknowledged",
+                "_ws.expert.severity": "4194304",
+                "_ws.expert.group": "33554432"
+              }
+            },
+            "btle.data_header.sequence_number": "1",
+            "btle.data_header.more_data": "0",
+            "btle.data_header.cte_info_present": "0",
+            "btle.data_header.rfu": "0",
+            "btle.data_header.length": "11"
+          },
+          "btle.length": "11",
+          "btle.l2cap_index": "56",
+          "btle.connection_parameters_in": "118",
+          "btle.crc": "0x807b29"
+        },
+        "btl2cap": {
+          "btl2cap.length": "7",
+          "btl2cap.cid": "0x0004"
+        },
+        "btatt": {
+          "btatt.opcode": "0x1b",
+          "btatt.opcode_tree": {
+            "btatt.opcode.authentication_signature": "0",
+            "btatt.opcode.command": "0",
+            "btatt.opcode.method": "0x1b"
+          },
+          "btatt.handle": "0x0034",
+          "btatt.value": "40:e3:33:60"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-11-24",
+    "_type": "doc",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.encap_type": "161",
+          "frame.time": "Nov 24, 2026 10:13:39.763007000 CET",
+          "frame.time_utc": "Nov 24, 2026 09:13:39.763007000 UTC",
+          "frame.time_epoch": "1795511619.763007000",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.011575000",
+          "frame.time_delta_displayed": "0.011575000",
+          "frame.time_relative": "598.709257000",
+          "frame.number": "126",
+          "frame.len": "37",
+          "frame.cap_len": "37",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "bluetooth:btle_rf:btle:btl2cap:btatt"
+        },
+        "bluetooth": {
+          "bluetooth.addr": "d9:c8:5e:32:03:3e",
+          "bluetooth.src": "d9:c8:5e:32:03:3e",
+          "bluetooth.addr": "54:6c:0e:64:4b:11",
+          "bluetooth.dst": "54:6c:0e:64:4b:11"
+        },
+        "btle_rf": {
+          "btle_rf.channel": "17",
+          "btle_rf.signal_dbm": "-50",
+          "btle_rf.signed_byte_unused": "-128",
+          "btle_rf.unsigned_byte_unused": "0",
+          "btle_rf.word_unused": "0x00000000",
+          "btle_rf.flags": "0x0d03",
+          "btle_rf.flags_tree": {
+            "btle_rf.flags.dewhitened": "1",
+            "btle_rf.flags.signal_dbm_valid": "1",
+            "btle_rf.flags.noise_dbm_valid": "0",
+            "btle_rf.flags.decrypted": "0",
+            "btle_rf.flags.reference_access_address_valid": "0",
+            "btle_rf.flags.access_address_offenses_valid": "0",
+            "btle_rf.flags.channel_aliased": "0",
+            "btle_rf.pdu_type": "2",
+            "btle_rf.flags.crc_checked": "1",
+            "btle_rf.flags.crc_valid": "1",
+            "btle_rf.flags.mic_checked": "0",
+            "btle_rf.flags.mic_valid": "0",
+            "btle_rf.phy": "0"
+          }
+        },
+        "btle": {
+          "btle.access_address": "0xd4b52a2b",
+          "btle.master_bd_addr": "d9:c8:5e:32:03:3e",
+          "btle.slave_bd_addr": "54:6c:0e:64:4b:11",
+          "btle.data_header": {
+            "btle.data_header.llid": "0x02",
+            "btle.data_header.next_expected_sequence_number": "1",
+            "btle.data_header.next_expected_sequence_number_tree": {
+              "_ws.expert": {
+                "btle.nack": "",
+                "_ws.expert.message": "Not acknowledged",
+                "_ws.expert.severity": "4194304",
+                "_ws.expert.group": "33554432"
+              }
+            },
+            "btle.data_header.sequence_number": "1",
+            "btle.data_header.more_data": "0",
+            "btle.data_header.cte_info_present": "0",
+            "btle.data_header.rfu": "0",
+            "btle.data_header.length": "18"
+          },
+          "btle.length": "18",
+          "btle.l2cap_index": "57",
+          "btle.connection_parameters_in": "118",
+          "btle.crc": "0x7688e1"
+        },
+        "btl2cap": {
+          "btl2cap.length": "14",
+          "btl2cap.cid": "0x0004"
+        },
+        "btatt": {
+          "btatt.opcode": "0x12",
+          "btatt.opcode_tree": {
+            "btatt.opcode.authentication_signature": "0",
+            "btatt.opcode.command": "0",
+            "btatt.opcode.method": "0x12"
+          },
+          "btatt.handle": "0x0037",
+          "btatt.value": "4e:ef:ca:c5:1a:c8:01:ee:81:66:ba"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-11-24",
+    "_type": "doc",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.encap_type": "161",
+          "frame.time": "Nov 24, 2026 10:13:39.793607000 CET",
+          "frame.time_utc": "Nov 24, 2026 09:13:39.793607000 UTC",
+          "frame.time_epoch": "1795511619.793607000",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.030150000",
+          "frame.time_delta_displayed": "0.030600000",
+          "frame.time_relative": "598.739857000",
+          "frame.number": "129",
+          "frame.len": "24",
+          "frame.cap_len": "24",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "bluetooth:btle_rf:btle:btl2cap:btatt"
+        },
+        "bluetooth": {
+          "bluetooth.addr": "54:6c:0e:64:4b:11",
+          "bluetooth.src": "54:6c:0e:64:4b:11",
+          "bluetooth.addr": "d9:c8:5e:32:03:3e",
+          "bluetooth.dst": "d9:c8:5e:32:03:3e"
+        },
+        "btle_rf": {
+          "btle_rf.channel": "30",
+          "btle_rf.signal_dbm": "-56",
+          "btle_rf.signed_byte_unused": "-128",
+          "btle_rf.unsigned_byte_unused": "0",
+          "btle_rf.word_unused": "0x00000000",
+          "btle_rf.flags": "0x0d83",
+          "btle_rf.flags_tree": {
+            "btle_rf.flags.dewhitened": "1",
+            "btle_rf.flags.signal_dbm_valid": "1",
+            "btle_rf.flags.noise_dbm_valid": "0",
+            "btle_rf.flags.decrypted": "0",
+            "btle_rf.flags.reference_access_address_valid": "0",
+            "btle_rf.flags.access_address_offenses_valid": "0",
+            "btle_rf.flags.channel_aliased": "0",
+            "btle_rf.pdu_type": "3",
+            "btle_rf.flags.crc_checked": "1",
+            "btle_rf.flags.crc_valid": "1",
+            "btle_rf.flags.mic_checked": "0",
+            "btle_rf.flags.mic_valid": "0",
+            "btle_rf.phy": "0"
+          }
+        },
+        "btle": {
+          "btle.access_address": "0xd4b52a2b",
+          "btle.master_bd_addr": "d9:c8:5e:32:03:3e",
+          "btle.slave_bd_addr": "54:6c:0e:64:4b:11",
+          "btle.data_header": {
+            "btle.data_header.llid": "0x02",
+            "btle.data_header.next_expected_sequence_number": "0",
+            "btle.data_header.next_expected_sequence_number_tree": {
+              "_ws.expert": {
+                "btle.nack": "",
+                "_ws.expert.message": "Not acknowledged",
+                "_ws.expert.severity": "4194304",
+                "_ws.expert.group": "33554432"
+              }
+            },
+            "btle.data_header.sequence_number": "1",
+            "btle.data_header.more_data": "0",
+            "btle.data_header.cte_info_present": "0",
+            "btle.data_header.rfu": "0",
+            "btle.data_header.length": "5"
+          },
+          "btle.length": "5",
+          "btle.l2cap_index": "58",
+          "btle.connection_parameters_in": "118",
+          "btle.crc": "0x7e1377"
+        },
+        "btl2cap": {
+          "btl2cap.length": "1",
+          "btl2cap.cid": "0x0004"
+        },
+        "btatt": {
+          "btatt.opcode": "0x13",
+          "btatt.opcode_tree": {
+            "btatt.opcode.authentication_signature": "0",
+            "btatt.opcode.command": "0",
+            "btatt.opcode.method": "0x13"
+          },
+          "btatt.handle": "0x0037",
+          "btatt.request_in_frame": "126"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-11-24",
+    "_type": "doc",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.encap_type": "161",
+          "frame.time": "Nov 24, 2026 10:13:39.824207000 CET",
+          "frame.time_utc": "Nov 24, 2026 09:13:39.824207000 UTC",
+          "frame.time_epoch": "1795511619.824207000",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.030150000",
+          "frame.time_delta_displayed": "0.030600000",
+          "frame.time_relative": "598.770457000",
+          "frame.number": "132",
+          "frame.len": "37",
+          "frame.cap_len": "37",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "bluetooth:btle_rf:btle:btl2cap:btatt"
+        },
+        "bluetooth": {
+          "bluetooth.addr": "54:6c:0e:64:4b:11",
+          "bluetooth.src": "54:6c:0e:64:4b:11",
+          "bluetooth.addr": "d9:c8:5e:32:03:3e",
+          "bluetooth.dst": "d9:c8:5e:32:03:3e"
+        },
+        "btle_rf": {
+          "btle_rf.channel": "5",
+          "btle_rf.signal_dbm": "-45",
+          "btle_rf.signed_byte_unused": "-128",
+          "btle_rf.unsigned_byte_unused": "0",
+          "btle_rf.word_unused": "0x00000000",
+          "btle_rf.flags": "0x0d83",
+          "btle_rf.flags_tree": {
+            "btle_rf.flags.dewhitened": "1",
+            "btle_rf.flags.signal_dbm_valid": "1",
+            "btle_rf.flags.noise_dbm_valid": "0",
+            "btle_rf.flags.decrypted": "0",
+            "btle_rf.flags.reference_access_address_valid": "0",
+            "btle_rf.flags.access_address_offenses_valid": "0",
+            "btle_rf.flags.channel_aliased": "0",
+            "btle_rf.pdu_type": "3",
+            "btle_rf.flags.crc_checked": "1",
+            "btle_rf.flags.crc_valid": "1",
+            "btle_rf.flags.mic_checked": "0",
+            "btle_rf.flags.mic_valid": "0",
+            "btle_rf.phy": "0"
+          }
+        },
+        "btle": {
+          "btle.access_address": "0xd4b52a2b",
+          "btle.master_bd_addr": "d9:c8:5e:32:03:3e",
+          "btle.slave_bd_addr": "54:6c:0e:64:4b:11",
+          "btle.data_header": {
+            "btle.data_header.llid": "0x02",
+            "btle.data_header.next_expected_sequence_number": "1",
+            "btle.data_header.next_expected_sequence_number_tree": {
+              "_ws.expert": {
+                "btle.nack": "",
+                "_ws.expert.message": "Not acknowledged",
+                "_ws.expert.severity": "4194304",
+                "_ws.expert.group": "33554432"
+              }
+            },
+            "btle.data_header.sequence_number": "1",
+            "btle.data_header.more_data": "0",
+            "btle.data_header.cte_info_present": "0",
+            "btle.data_header.rfu": "0",
+            "btle.data_header.length": "18"
+          },
+          "btle.length": "18",
+          "btle.l2cap_index": "59",
+          "btle.connection_parameters_in": "118",
+          "btle.crc": "0xe54fd0"
+        },
+        "btl2cap": {
+          "btl2cap.length": "14",
+          "btl2cap.cid": "0x0004"
+        },
+        "btatt": {
+          "btatt.opcode": "0x1b",
+          "btatt.opcode_tree": {
+            "btatt.opcode.authentication_signature": "0",
+            "btatt.opcode.command": "0",
+            "btatt.opcode.method": "0x1b"
+          },
+          "btatt.handle": "0x0039",
+          "btatt.value": "4c:ef:ca:c5:1a:c8:01:c7:90:f9:2d"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-11-24",
+    "_type": "doc",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.encap_type": "161",
+          "frame.time": "Nov 24, 2026 10:15:30.440290000 CET",
+          "frame.time_utc": "Nov 24, 2026 09:15:30.440290000 UTC",
+          "frame.time_epoch": "1795511730.440290000",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.030150000",
+          "frame.time_delta_displayed": "110.616083000",
+          "frame.time_relative": "709.386540000",
+          "frame.number": "147",
+          "frame.len": "26",
+          "frame.cap_len": "26",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "bluetooth:btle_rf:btle:btl2cap:btatt"
+        },
+        "bluetooth": {
+          "bluetooth.addr": "d9:c8:5e:32:03:3e",
+          "bluetooth.src": "d9:c8:5e:32:03:3e",
+          "bluetooth.addr": "54:6c:0e:64:4b:11",
+          "bluetooth.dst": "54:6c:0e:64:4b:11"
+        },
+        "btle_rf": {
+          "btle_rf.channel": "26",
+          "btle_rf.signal_dbm": "-73",
+          "btle_rf.signed_byte_unused": "-128",
+          "btle_rf.unsigned_byte_unused": "0",
+          "btle_rf.word_unused": "0x00000000",
+          "btle_rf.flags": "0x0d03",
+          "btle_rf.flags_tree": {
+            "btle_rf.flags.dewhitened": "1",
+            "btle_rf.flags.signal_dbm_valid": "1",
+            "btle_rf.flags.noise_dbm_valid": "0",
+            "btle_rf.flags.decrypted": "0",
+            "btle_rf.flags.reference_access_address_valid": "0",
+            "btle_rf.flags.access_address_offenses_valid": "0",
+            "btle_rf.flags.channel_aliased": "0",
+            "btle_rf.pdu_type": "2",
+            "btle_rf.flags.crc_checked": "1",
+            "btle_rf.flags.crc_valid": "1",
+            "btle_rf.flags.mic_checked": "0",
+            "btle_rf.flags.mic_valid": "0",
+            "btle_rf.phy": "0"
+          }
+        },
+        "btle": {
+          "btle.access_address": "0xc1d71081",
+          "btle.master_bd_addr": "d9:c8:5e:32:03:3e",
+          "btle.slave_bd_addr": "54:6c:0e:64:4b:11",
+          "btle.data_header": {
+            "btle.data_header.llid": "0x02",
+            "btle.data_header.next_expected_sequence_number": "1",
+            "btle.data_header.next_expected_sequence_number_tree": {
+              "_ws.expert": {
+                "btle.nack": "",
+                "_ws.expert.message": "Not acknowledged",
+                "_ws.expert.severity": "4194304",
+                "_ws.expert.group": "33554432"
+              }
+            },
+            "btle.data_header.sequence_number": "0",
+            "btle.data_header.more_data": "0",
+            "btle.data_header.cte_info_present": "0",
+            "btle.data_header.rfu": "0",
+            "btle.data_header.length": "7"
+          },
+          "btle.length": "7",
+          "btle.l2cap_index": "62",
+          "btle.connection_parameters_in": "142",
+          "btle.crc": "0xdcc790"
+        },
+        "btl2cap": {
+          "btl2cap.length": "3",
+          "btl2cap.cid": "0x0004"
+        },
+        "btatt": {
+          "btatt.opcode": "0x0a",
+          "btatt.opcode_tree": {
+            "btatt.opcode.authentication_signature": "0",
+            "btatt.opcode.command": "0",
+            "btatt.opcode.method": "0x0a"
+          },
+          "btatt.handle": "0x003c"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-11-24",
+    "_type": "doc",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.encap_type": "161",
+          "frame.time": "Nov 24, 2026 10:15:30.440590000 CET",
+          "frame.time_utc": "Nov 24, 2026 09:15:30.440590000 UTC",
+          "frame.time_epoch": "1795511730.440590000",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.000300000",
+          "frame.time_delta_displayed": "0.000300000",
+          "frame.time_relative": "709.386840000",
+          "frame.number": "148",
+          "frame.len": "26",
+          "frame.cap_len": "26",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "bluetooth:btle_rf:btle:btl2cap:btatt"
+        },
+        "bluetooth": {
+          "bluetooth.addr": "54:6c:0e:64:4b:11",
+          "bluetooth.src": "54:6c:0e:64:4b:11",
+          "bluetooth.addr": "d9:c8:5e:32:03:3e",
+          "bluetooth.dst": "d9:c8:5e:32:03:3e"
+        },
+        "btle_rf": {
+          "btle_rf.channel": "26",
+          "btle_rf.signal_dbm": "-64",
+          "btle_rf.signed_byte_unused": "-128",
+          "btle_rf.unsigned_byte_unused": "0",
+          "btle_rf.word_unused": "0x00000000",
+          "btle_rf.flags": "0x0d83",
+          "btle_rf.flags_tree": {
+            "btle_rf.flags.dewhitened": "1",
+            "btle_rf.flags.signal_dbm_valid": "1",
+            "btle_rf.flags.noise_dbm_valid": "0",
+            "btle_rf.flags.decrypted": "0",
+            "btle_rf.flags.reference_access_address_valid": "0",
+            "btle_rf.flags.access_address_offenses_valid": "0",
+            "btle_rf.flags.channel_aliased": "0",
+            "btle_rf.pdu_type": "3",
+            "btle_rf.flags.crc_checked": "1",
+            "btle_rf.flags.crc_valid": "1",
+            "btle_rf.flags.mic_checked": "0",
+            "btle_rf.flags.mic_valid": "0",
+            "btle_rf.phy": "0"
+          }
+        },
+        "btle": {
+          "btle.access_address": "0xc1d71081",
+          "btle.master_bd_addr": "d9:c8:5e:32:03:3e",
+          "btle.slave_bd_addr": "54:6c:0e:64:4b:11",
+          "btle.data_header": {
+            "btle.data_header.llid": "0x02",
+            "btle.data_header.next_expected_sequence_number": "0",
+            "btle.data_header.next_expected_sequence_number_tree": {
+              "_ws.expert": {
+                "btle.nack": "",
+                "_ws.expert.message": "Not acknowledged",
+                "_ws.expert.severity": "4194304",
+                "_ws.expert.group": "33554432"
+              }
+            },
+            "btle.data_header.sequence_number": "0",
+            "btle.data_header.more_data": "0",
+            "btle.data_header.cte_info_present": "0",
+            "btle.data_header.rfu": "0",
+            "btle.data_header.length": "7"
+          },
+          "btle.length": "7",
+          "btle.l2cap_index": "63",
+          "btle.connection_parameters_in": "142",
+          "btle.crc": "0x21524a"
+        },
+        "btl2cap": {
+          "btl2cap.length": "3",
+          "btl2cap.cid": "0x0004"
+        },
+        "btatt": {
+          "btatt.opcode": "0x0b",
+          "btatt.opcode_tree": {
+            "btatt.opcode.authentication_signature": "0",
+            "btatt.opcode.command": "0",
+            "btatt.opcode.method": "0x0b"
+          },
+          "btatt.handle": "0x003c",
+          "btatt.value": "24:00",
+          "btatt.request_in_frame": "147"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-11-24",
+    "_type": "doc",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.encap_type": "161",
+          "frame.time": "Nov 24, 2026 10:15:30.478157000 CET",
+          "frame.time_utc": "Nov 24, 2026 09:15:30.478157000 UTC",
+          "frame.time_epoch": "1795511730.478157000",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.030150000",
+          "frame.time_delta_displayed": "0.037567000",
+          "frame.time_relative": "709.424407000",
+          "frame.number": "151",
+          "frame.len": "28",
+          "frame.cap_len": "28",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "bluetooth:btle_rf:btle:btl2cap:btatt"
+        },
+        "bluetooth": {
+          "bluetooth.addr": "d9:c8:5e:32:03:3e",
+          "bluetooth.src": "d9:c8:5e:32:03:3e",
+          "bluetooth.addr": "54:6c:0e:64:4b:11",
+          "bluetooth.dst": "54:6c:0e:64:4b:11"
+        },
+        "btle_rf": {
+          "btle_rf.channel": "4",
+          "btle_rf.signal_dbm": "-50",
+          "btle_rf.signed_byte_unused": "-128",
+          "btle_rf.unsigned_byte_unused": "0",
+          "btle_rf.word_unused": "0x00000000",
+          "btle_rf.flags": "0x0d03",
+          "btle_rf.flags_tree": {
+            "btle_rf.flags.dewhitened": "1",
+            "btle_rf.flags.signal_dbm_valid": "1",
+            "btle_rf.flags.noise_dbm_valid": "0",
+            "btle_rf.flags.decrypted": "0",
+            "btle_rf.flags.reference_access_address_valid": "0",
+            "btle_rf.flags.access_address_offenses_valid": "0",
+            "btle_rf.flags.channel_aliased": "0",
+            "btle_rf.pdu_type": "2",
+            "btle_rf.flags.crc_checked": "1",
+            "btle_rf.flags.crc_valid": "1",
+            "btle_rf.flags.mic_checked": "0",
+            "btle_rf.flags.mic_valid": "0",
+            "btle_rf.phy": "0"
+          }
+        },
+        "btle": {
+          "btle.access_address": "0xc1d71081",
+          "btle.master_bd_addr": "d9:c8:5e:32:03:3e",
+          "btle.slave_bd_addr": "54:6c:0e:64:4b:11",
+          "btle.data_header": {
+            "btle.data_header.llid": "0x02",
+            "btle.data_header.next_expected_sequence_number": "1",
+            "btle.data_header.next_expected_sequence_number_tree": {
+              "_ws.expert": {
+                "btle.nack": "",
+                "_ws.expert.message": "Not acknowledged",
+                "_ws.expert.severity": "4194304",
+                "_ws.expert.group": "33554432"
+              }
+            },
+            "btle.data_header.sequence_number": "0",
+            "btle.data_header.more_data": "0",
+            "btle.data_header.cte_info_present": "0",
+            "btle.data_header.rfu": "0",
+            "btle.data_header.length": "9"
+          },
+          "btle.length": "9",
+          "btle.l2cap_index": "64",
+          "btle.connection_parameters_in": "142",
+          "btle.crc": "0xfc4e81"
+        },
+        "btl2cap": {
+          "btl2cap.length": "5",
+          "btl2cap.cid": "0x0004"
+        },
+        "btatt": {
+          "btatt.opcode": "0x12",
+          "btatt.opcode_tree": {
+            "btatt.opcode.authentication_signature": "0",
+            "btatt.opcode.command": "0",
+            "btatt.opcode.method": "0x12"
+          },
+          "btatt.handle": "0x0035",
+          "btatt.value": "01:00"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-11-24",
+    "_type": "doc",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.encap_type": "161",
+          "frame.time": "Nov 24, 2026 10:15:30.478457000 CET",
+          "frame.time_utc": "Nov 24, 2026 09:15:30.478457000 UTC",
+          "frame.time_epoch": "1795511730.478457000",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.000300000",
+          "frame.time_delta_displayed": "0.000300000",
+          "frame.time_relative": "709.424707000",
+          "frame.number": "152",
+          "frame.len": "24",
+          "frame.cap_len": "24",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "bluetooth:btle_rf:btle:btl2cap:btatt"
+        },
+        "bluetooth": {
+          "bluetooth.addr": "54:6c:0e:64:4b:11",
+          "bluetooth.src": "54:6c:0e:64:4b:11",
+          "bluetooth.addr": "d9:c8:5e:32:03:3e",
+          "bluetooth.dst": "d9:c8:5e:32:03:3e"
+        },
+        "btle_rf": {
+          "btle_rf.channel": "4",
+          "btle_rf.signal_dbm": "-61",
+          "btle_rf.signed_byte_unused": "-128",
+          "btle_rf.unsigned_byte_unused": "0",
+          "btle_rf.word_unused": "0x00000000",
+          "btle_rf.flags": "0x0d83",
+          "btle_rf.flags_tree": {
+            "btle_rf.flags.dewhitened": "1",
+            "btle_rf.flags.signal_dbm_valid": "1",
+            "btle_rf.flags.noise_dbm_valid": "0",
+            "btle_rf.flags.decrypted": "0",
+            "btle_rf.flags.reference_access_address_valid": "0",
+            "btle_rf.flags.access_address_offenses_valid": "0",
+            "btle_rf.flags.channel_aliased": "0",
+            "btle_rf.pdu_type": "3",
+            "btle_rf.flags.crc_checked": "1",
+            "btle_rf.flags.crc_valid": "1",
+            "btle_rf.flags.mic_checked": "0",
+            "btle_rf.flags.mic_valid": "0",
+            "btle_rf.phy": "0"
+          }
+        },
+        "btle": {
+          "btle.access_address": "0xc1d71081",
+          "btle.master_bd_addr": "d9:c8:5e:32:03:3e",
+          "btle.slave_bd_addr": "54:6c:0e:64:4b:11",
+          "btle.data_header": {
+            "btle.data_header.llid": "0x02",
+            "btle.data_header.next_expected_sequence_number": "0",
+            "btle.data_header.next_expected_sequence_number_tree": {
+              "_ws.expert": {
+                "btle.nack": "",
+                "_ws.expert.message": "Not acknowledged",
+                "_ws.expert.severity": "4194304",
+                "_ws.expert.group": "33554432"
+              }
+            },
+            "btle.data_header.sequence_number": "0",
+            "btle.data_header.more_data": "0",
+            "btle.data_header.cte_info_present": "0",
+            "btle.data_header.rfu": "0",
+            "btle.data_header.length": "5"
+          },
+          "btle.length": "5",
+          "btle.l2cap_index": "65",
+          "btle.connection_parameters_in": "142",
+          "btle.crc": "0x678251"
+        },
+        "btl2cap": {
+          "btl2cap.length": "1",
+          "btl2cap.cid": "0x0004"
+        },
+        "btatt": {
+          "btatt.opcode": "0x13",
+          "btatt.opcode_tree": {
+            "btatt.opcode.authentication_signature": "0",
+            "btatt.opcode.command": "0",
+            "btatt.opcode.method": "0x13"
+          },
+          "btatt.handle": "0x0035",
+          "btatt.request_in_frame": "151"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-11-24",
+    "_type": "doc",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.encap_type": "161",
+          "frame.time": "Nov 24, 2026 10:15:30.509057000 CET",
+          "frame.time_utc": "Nov 24, 2026 09:15:30.509057000 UTC",
+          "frame.time_epoch": "1795511730.509057000",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.030150000",
+          "frame.time_delta_displayed": "0.030600000",
+          "frame.time_relative": "709.455307000",
+          "frame.number": "155",
+          "frame.len": "30",
+          "frame.cap_len": "30",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "bluetooth:btle_rf:btle:btl2cap:btatt"
+        },
+        "bluetooth": {
+          "bluetooth.addr": "54:6c:0e:64:4b:11",
+          "bluetooth.src": "54:6c:0e:64:4b:11",
+          "bluetooth.addr": "d9:c8:5e:32:03:3e",
+          "bluetooth.dst": "d9:c8:5e:32:03:3e"
+        },
+        "btle_rf": {
+          "btle_rf.channel": "13",
+          "btle_rf.signal_dbm": "-54",
+          "btle_rf.signed_byte_unused": "-128",
+          "btle_rf.unsigned_byte_unused": "0",
+          "btle_rf.word_unused": "0x00000000",
+          "btle_rf.flags": "0x0d83",
+          "btle_rf.flags_tree": {
+            "btle_rf.flags.dewhitened": "1",
+            "btle_rf.flags.signal_dbm_valid": "1",
+            "btle_rf.flags.noise_dbm_valid": "0",
+            "btle_rf.flags.decrypted": "0",
+            "btle_rf.flags.reference_access_address_valid": "0",
+            "btle_rf.flags.access_address_offenses_valid": "0",
+            "btle_rf.flags.channel_aliased": "0",
+            "btle_rf.pdu_type": "3",
+            "btle_rf.flags.crc_checked": "1",
+            "btle_rf.flags.crc_valid": "1",
+            "btle_rf.flags.mic_checked": "0",
+            "btle_rf.flags.mic_valid": "0",
+            "btle_rf.phy": "0"
+          }
+        },
+        "btle": {
+          "btle.access_address": "0xc1d71081",
+          "btle.master_bd_addr": "d9:c8:5e:32:03:3e",
+          "btle.slave_bd_addr": "54:6c:0e:64:4b:11",
+          "btle.data_header": {
+            "btle.data_header.llid": "0x02",
+            "btle.data_header.next_expected_sequence_number": "1",
+            "btle.data_header.next_expected_sequence_number_tree": {
+              "_ws.expert": {
+                "btle.nack": "",
+                "_ws.expert.message": "Not acknowledged",
+                "_ws.expert.severity": "4194304",
+                "_ws.expert.group": "33554432"
+              }
+            },
+            "btle.data_header.sequence_number": "0",
+            "btle.data_header.more_data": "0",
+            "btle.data_header.cte_info_present": "0",
+            "btle.data_header.rfu": "0",
+            "btle.data_header.length": "11"
+          },
+          "btle.length": "11",
+          "btle.l2cap_index": "66",
+          "btle.connection_parameters_in": "142",
+          "btle.crc": "0xa98831"
+        },
+        "btl2cap": {
+          "btl2cap.length": "7",
+          "btl2cap.cid": "0x0004"
+        },
+        "btatt": {
+          "btatt.opcode": "0x1b",
+          "btatt.opcode_tree": {
+            "btatt.opcode.authentication_signature": "0",
+            "btatt.opcode.command": "0",
+            "btatt.opcode.method": "0x1b"
+          },
+          "btatt.handle": "0x0034",
+          "btatt.value": "30:47:24:c4"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-11-24",
+    "_type": "doc",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.encap_type": "161",
+          "frame.time": "Nov 24, 2026 10:15:30.553616000 CET",
+          "frame.time_utc": "Nov 24, 2026 09:15:30.553616000 UTC",
+          "frame.time_epoch": "1795511730.553616000",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.044559000",
+          "frame.time_delta_displayed": "0.044559000",
+          "frame.time_relative": "709.499866000",
+          "frame.number": "156",
+          "frame.len": "37",
+          "frame.cap_len": "37",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "bluetooth:btle_rf:btle:btl2cap:btatt"
+        },
+        "bluetooth": {
+          "bluetooth.addr": "d9:c8:5e:32:03:3e",
+          "bluetooth.src": "d9:c8:5e:32:03:3e",
+          "bluetooth.addr": "54:6c:0e:64:4b:11",
+          "bluetooth.dst": "54:6c:0e:64:4b:11"
+        },
+        "btle_rf": {
+          "btle_rf.channel": "21",
+          "btle_rf.signal_dbm": "-60",
+          "btle_rf.signed_byte_unused": "-128",
+          "btle_rf.unsigned_byte_unused": "0",
+          "btle_rf.word_unused": "0x00000000",
+          "btle_rf.flags": "0x0d03",
+          "btle_rf.flags_tree": {
+            "btle_rf.flags.dewhitened": "1",
+            "btle_rf.flags.signal_dbm_valid": "1",
+            "btle_rf.flags.noise_dbm_valid": "0",
+            "btle_rf.flags.decrypted": "0",
+            "btle_rf.flags.reference_access_address_valid": "0",
+            "btle_rf.flags.access_address_offenses_valid": "0",
+            "btle_rf.flags.channel_aliased": "0",
+            "btle_rf.pdu_type": "2",
+            "btle_rf.flags.crc_checked": "1",
+            "btle_rf.flags.crc_valid": "1",
+            "btle_rf.flags.mic_checked": "0",
+            "btle_rf.flags.mic_valid": "0",
+            "btle_rf.phy": "0"
+          }
+        },
+        "btle": {
+          "btle.access_address": "0xc1d71081",
+          "btle.master_bd_addr": "d9:c8:5e:32:03:3e",
+          "btle.slave_bd_addr": "54:6c:0e:64:4b:11",
+          "btle.data_header": {
+            "btle.data_header.llid": "0x02",
+            "btle.data_header.next_expected_sequence_number": "0",
+            "btle.data_header.next_expected_sequence_number_tree": {
+              "_ws.expert": {
+                "btle.nack": "",
+                "_ws.expert.message": "Not acknowledged",
+                "_ws.expert.severity": "4194304",
+                "_ws.expert.group": "33554432"
+              }
+            },
+            "btle.data_header.sequence_number": "0",
+            "btle.data_header.more_data": "0",
+            "btle.data_header.cte_info_present": "0",
+            "btle.data_header.rfu": "0",
+            "btle.data_header.length": "18"
+          },
+          "btle.length": "18",
+          "btle.l2cap_index": "67",
+          "btle.connection_parameters_in": "142",
+          "btle.crc": "0x237fda"
+        },
+        "btl2cap": {
+          "btl2cap.length": "14",
+          "btl2cap.cid": "0x0004"
+        },
+        "btatt": {
+          "btatt.opcode": "0x12",
+          "btatt.opcode_tree": {
+            "btatt.opcode.authentication_signature": "0",
+            "btatt.opcode.command": "0",
+            "btatt.opcode.method": "0x12"
+          },
+          "btatt.handle": "0x0037",
+          "btatt.value": "4d:ee:ca:b5:be:df:a5:91:fe:a4:21"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-11-24",
+    "_type": "doc",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.encap_type": "161",
+          "frame.time": "Nov 24, 2026 10:15:30.584216000 CET",
+          "frame.time_utc": "Nov 24, 2026 09:15:30.584216000 UTC",
+          "frame.time_epoch": "1795511730.584216000",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.030150000",
+          "frame.time_delta_displayed": "0.030600000",
+          "frame.time_relative": "709.530466000",
+          "frame.number": "159",
+          "frame.len": "24",
+          "frame.cap_len": "24",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "bluetooth:btle_rf:btle:btl2cap:btatt"
+        },
+        "bluetooth": {
+          "bluetooth.addr": "54:6c:0e:64:4b:11",
+          "bluetooth.src": "54:6c:0e:64:4b:11",
+          "bluetooth.addr": "d9:c8:5e:32:03:3e",
+          "bluetooth.dst": "d9:c8:5e:32:03:3e"
+        },
+        "btle_rf": {
+          "btle_rf.channel": "29",
+          "btle_rf.signal_dbm": "-53",
+          "btle_rf.signed_byte_unused": "-128",
+          "btle_rf.unsigned_byte_unused": "0",
+          "btle_rf.word_unused": "0x00000000",
+          "btle_rf.flags": "0x0d83",
+          "btle_rf.flags_tree": {
+            "btle_rf.flags.dewhitened": "1",
+            "btle_rf.flags.signal_dbm_valid": "1",
+            "btle_rf.flags.noise_dbm_valid": "0",
+            "btle_rf.flags.decrypted": "0",
+            "btle_rf.flags.reference_access_address_valid": "0",
+            "btle_rf.flags.access_address_offenses_valid": "0",
+            "btle_rf.flags.channel_aliased": "0",
+            "btle_rf.pdu_type": "3",
+            "btle_rf.flags.crc_checked": "1",
+            "btle_rf.flags.crc_valid": "1",
+            "btle_rf.flags.mic_checked": "0",
+            "btle_rf.flags.mic_valid": "0",
+            "btle_rf.phy": "0"
+          }
+        },
+        "btle": {
+          "btle.access_address": "0xc1d71081",
+          "btle.master_bd_addr": "d9:c8:5e:32:03:3e",
+          "btle.slave_bd_addr": "54:6c:0e:64:4b:11",
+          "btle.data_header": {
+            "btle.data_header.llid": "0x02",
+            "btle.data_header.next_expected_sequence_number": "1",
+            "btle.data_header.next_expected_sequence_number_tree": {
+              "_ws.expert": {
+                "btle.nack": "",
+                "_ws.expert.message": "Not acknowledged",
+                "_ws.expert.severity": "4194304",
+                "_ws.expert.group": "33554432"
+              }
+            },
+            "btle.data_header.sequence_number": "0",
+            "btle.data_header.more_data": "0",
+            "btle.data_header.cte_info_present": "0",
+            "btle.data_header.rfu": "0",
+            "btle.data_header.length": "5"
+          },
+          "btle.length": "5",
+          "btle.l2cap_index": "68",
+          "btle.connection_parameters_in": "142",
+          "btle.crc": "0x36debf"
+        },
+        "btl2cap": {
+          "btl2cap.length": "1",
+          "btl2cap.cid": "0x0004"
+        },
+        "btatt": {
+          "btatt.opcode": "0x13",
+          "btatt.opcode_tree": {
+            "btatt.opcode.authentication_signature": "0",
+            "btatt.opcode.command": "0",
+            "btatt.opcode.method": "0x13"
+          },
+          "btatt.handle": "0x0037",
+          "btatt.request_in_frame": "156"
+        }
+      }
+    }
+  },
+  {
+    "_index": "packets-2026-11-24",
+    "_type": "doc",
+    "_score": null,
+    "_source": {
+      "layers": {
+        "frame": {
+          "frame.encap_type": "161",
+          "frame.time": "Nov 24, 2026 10:15:30.584516000 CET",
+          "frame.time_utc": "Nov 24, 2026 09:15:30.584516000 UTC",
+          "frame.time_epoch": "1795511730.584516000",
+          "frame.offset_shift": "0.000000000",
+          "frame.time_delta": "0.000300000",
+          "frame.time_delta_displayed": "0.000300000",
+          "frame.time_relative": "709.530766000",
+          "frame.number": "160",
+          "frame.len": "37",
+          "frame.cap_len": "37",
+          "frame.marked": "0",
+          "frame.ignored": "0",
+          "frame.protocols": "bluetooth:btle_rf:btle:btl2cap:btatt"
+        },
+        "bluetooth": {
+          "bluetooth.addr": "54:6c:0e:64:4b:11",
+          "bluetooth.src": "54:6c:0e:64:4b:11",
+          "bluetooth.addr": "d9:c8:5e:32:03:3e",
+          "bluetooth.dst": "d9:c8:5e:32:03:3e"
+        },
+        "btle_rf": {
+          "btle_rf.channel": "29",
+          "btle_rf.signal_dbm": "-62",
+          "btle_rf.signed_byte_unused": "-128",
+          "btle_rf.unsigned_byte_unused": "0",
+          "btle_rf.word_unused": "0x00000000",
+          "btle_rf.flags": "0x0d83",
+          "btle_rf.flags_tree": {
+            "btle_rf.flags.dewhitened": "1",
+            "btle_rf.flags.signal_dbm_valid": "1",
+            "btle_rf.flags.noise_dbm_valid": "0",
+            "btle_rf.flags.decrypted": "0",
+            "btle_rf.flags.reference_access_address_valid": "0",
+            "btle_rf.flags.access_address_offenses_valid": "0",
+            "btle_rf.flags.channel_aliased": "0",
+            "btle_rf.pdu_type": "3",
+            "btle_rf.flags.crc_checked": "1",
+            "btle_rf.flags.crc_valid": "1",
+            "btle_rf.flags.mic_checked": "0",
+            "btle_rf.flags.mic_valid": "0",
+            "btle_rf.phy": "0"
+          }
+        },
+        "btle": {
+          "btle.access_address": "0xc1d71081",
+          "btle.master_bd_addr": "d9:c8:5e:32:03:3e",
+          "btle.slave_bd_addr": "54:6c:0e:64:4b:11",
+          "btle.data_header": {
+            "btle.data_header.llid": "0x02",
+            "btle.data_header.next_expected_sequence_number": "1",
+            "btle.data_header.next_expected_sequence_number_tree": {
+              "_ws.expert": {
+                "btle.nack": "",
+                "_ws.expert.message": "Not acknowledged",
+                "_ws.expert.severity": "4194304",
+                "_ws.expert.group": "33554432"
+              }
+            },
+            "btle.data_header.sequence_number": "1",
+            "btle.data_header.more_data": "0",
+            "btle.data_header.cte_info_present": "0",
+            "btle.data_header.rfu": "0",
+            "btle.data_header.length": "18"
+          },
+          "btle.length": "18",
+          "btle.l2cap_index": "69",
+          "btle.connection_parameters_in": "142",
+          "btle.crc": "0x9b9e6a"
+        },
+        "btl2cap": {
+          "btl2cap.length": "14",
+          "btl2cap.cid": "0x0004"
+        },
+        "btatt": {
+          "btatt.opcode": "0x1b",
+          "btatt.opcode_tree": {
+            "btatt.opcode.authentication_signature": "0",
+            "btatt.opcode.command": "0",
+            "btatt.opcode.method": "0x1b"
+          },
+          "btatt.handle": "0x0039",
+          "btatt.value": "4c:ee:ca:b5:be:df:a5:25:f5:d3:87"
+        }
+      }
+    }
+  }
+]
